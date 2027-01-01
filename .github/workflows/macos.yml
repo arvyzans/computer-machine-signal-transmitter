@@ -1,0 +1,22 @@
+name: macOS
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  terminal:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - run: brew install gitleaks
+      - run: gitleaks dir --redact .
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: ArthurSonzogni/FTXUI
+          ref: cdf28903a7781f97ba94d30b79c3a4b0c97ccce7
+          path: build-deps/ftxui
+          persist-credentials: false
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DFTXUI_SOURCE="$PWD/build-deps/ftxui"
+      - run: cmake --build build
+      - run: ctest --test-dir build --output-on-failure

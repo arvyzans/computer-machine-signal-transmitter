@@ -1,0 +1,118 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "CMST-0.1.0-local-development-arm64",
+  "documentNamespace": "https://spdx.org/spdxdocs/cmst-9e238d5a-ef4a-488b-831c-25a566ec296f",
+  "creationInfo": {
+    "creators": [
+      "Tool: CMST-inventory-1"
+    ],
+    "created": "2027-01-01T04:38:17Z"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-CMST",
+      "name": "CM Signal Transmitter",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Terminal and optional GUI development builds. Project license pending."
+    },
+    {
+      "SPDXID": "SPDXRef-FTXUI",
+      "name": "FTXUI",
+      "versionInfo": "5.0.0",
+      "downloadLocation": "git+https://github.com/ArthurSonzogni/FTXUI.git@cdf28903a7781f97ba94d30b79c3a4b0c97ccce7",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "Copyright (c) 2019 Arthur Sonzogni.",
+      "comment": "Static component, dom and screen libraries."
+    },
+    {
+      "SPDXID": "SPDXRef-SQLite",
+      "name": "SQLite",
+      "versionInfo": "3.54.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Apple dynamic library. Upstream public domain dedication at https://www.sqlite.org/copyright.html"
+    },
+    {
+      "SPDXID": "SPDXRef-macOS",
+      "name": "Apple system frameworks and runtime",
+      "versionInfo": "27.3.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Foundation, CoreFoundation, CoreWLAN, Network, libSystem, libc++, libobjc. OS supplied."
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase",
+      "name": "QtBase",
+      "versionInfo": "6.14.0-alpha1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Core, Gui, Widgets and platform support. Existing local build, not included in terminal ZIP. See DEPENDENCIES.md."
+    },
+    {
+      "SPDXID": "SPDXRef-QtSvg",
+      "name": "QtSvg",
+      "versionInfo": "6.14.0-alpha1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "SVG generation. Existing local build, not included in terminal ZIP. See DEPENDENCIES.md."
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-CMST"
+    },
+    {
+      "spdxElementId": "SPDXRef-CMST",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-FTXUI"
+    },
+    {
+      "spdxElementId": "SPDXRef-CMST",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-SQLite"
+    },
+    {
+      "spdxElementId": "SPDXRef-CMST",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-macOS"
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OPTIONAL_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-CMST"
+    },
+    {
+      "spdxElementId": "SPDXRef-QtSvg",
+      "relationshipType": "OPTIONAL_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-CMST"
+    },
+    {
+      "spdxElementId": "SPDXRef-QtSvg",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-QtBase"
+    }
+  ]
+}

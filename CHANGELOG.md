@@ -1,0 +1,27 @@
+# Changelog
+
+## Unreleased — shared protection
+
+- Bound native radio access to a private authorized store and verified local counter scope.
+- Added calibration consistency checks, transactional sample and event writes, bounded imports and worker queues, and verified backup replacement.
+- Required a reviewed FTXUI source checkout and blocked packaging pending license review. See [verification and limits](docs/PROTECTION.md).
+
+## Unreleased — current-directory installer
+
+- Added a standalone cmst-installer launcher and per-directory installation, verification, repair and removal of ./cmst. The existing transtart installer remains available.
+
+## Unreleased — hardware feasibility
+
+- Added an authorized, non-recording diagnostic and one-shot local Wi-Fi traffic measurement with separate consent.
+- Kept the terminal numeric and removed speculative motion labels. Previous recorded history remains unchanged.
+- Moved the backup destination outside the source tree. Existing snapshots stay in place.
+- Added synthetic counter and authorization tests, pinned the CI FTXUI revision and documented release blockers.
+
+## Unreleased — local scientific dashboard
+
+- Built a separate Qt Widgets dashboard and added the gui launcher. Terminal builds remain independent of Qt.
+- Added authorized local route inspection, optional local traffic history, numeric CLI reporting and rate charts.
+- Added waveform, EMA, normalization, variance, frequency spectrum and topology views. Simulation, file history and live readings retain distinct labels.
+- Added offline topology history, explicit link evidence, device filters, replay, chart exports, session deletion and file comparison.
+- Added paged database inspection and incremental CSV preview. Live calibration details now include observed read rate and timing. New live keys require recalibration.
+- Added a terminal development ZIP with a checksum and original text artwork.

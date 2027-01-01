@@ -1,0 +1,1581 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "CMST-0.1.0-development-source-inventory",
+  "documentNamespace": "https://spdx.org/spdxdocs/cmst-9c9e6955-c97e-59bf-a5f0-4193d519a93a",
+  "creationInfo": {
+    "creators": [
+      "Tool: CMST-license-audit-1"
+    ],
+    "created": "2027-01-01T05:08:58Z"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-CMST",
+      "name": "CM Signal Transmitter",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Terminal and optional GUI development builds. Project license pending."
+    },
+    {
+      "SPDXID": "SPDXRef-FTXUI",
+      "name": "FTXUI",
+      "versionInfo": "5.0.0",
+      "downloadLocation": "git+https://github.com/ArthurSonzogni/FTXUI.git@cdf28903a7781f97ba94d30b79c3a4b0c97ccce7",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "Copyright (c) 2019 Arthur Sonzogni.",
+      "comment": "Static component, dom and screen libraries."
+    },
+    {
+      "SPDXID": "SPDXRef-SQLite",
+      "name": "SQLite",
+      "versionInfo": "3.54.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Apple dynamic library. Upstream public domain dedication at https://www.sqlite.org/copyright.html"
+    },
+    {
+      "SPDXID": "SPDXRef-macOS",
+      "name": "Apple system frameworks and runtime",
+      "versionInfo": "27.3.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Foundation, CoreFoundation, CoreWLAN, Network, libSystem, libc++, libobjc. OS supplied."
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase",
+      "name": "QtBase",
+      "versionInfo": "6.14.0-alpha1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "Core, Gui, Widgets and platform support. Existing local build, not included in terminal ZIP. See DEPENDENCIES.md."
+    },
+    {
+      "SPDXID": "SPDXRef-QtSvg",
+      "name": "QtSvg",
+      "versionInfo": "6.14.0-alpha1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "comment": "SVG generation. Existing local build, not included in terminal ZIP. See DEPENDENCIES.md."
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-d3d12memoryallocator",
+      "name": "D3D12 Memory Allocator",
+      "versionInfo": "v3.1.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2019-2026 Advanced Micro Devices, Inc. All rights reserved.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/D3D12MemoryAllocator/qt_attribution.json SHA256 ad36f74f9d5bb4c2a5d7bce97507711452a2089c1f4f673473bf75d17851f381"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-vulkanmemoryallocator",
+      "name": "Vulkan Memory Allocator",
+      "versionInfo": "3.3.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2017-2025 Advanced Micro Devices, Inc. All rights reserved.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/VulkanMemoryAllocator/qt_attribution.json SHA256 bdadb296dc4d3aadea5f9eb68f8f4abab2e6a9e135fec084d2914c030af5bab2"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-android-native-style",
+      "name": "Native Style for Android",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2005 The Android Open Source Project",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/android/qt_attribution.json SHA256 120710d661892ceb44a94556c56998795372334674c79710947282e8279ef415"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-blake2",
+      "name": "BLAKE2 (reference implementation)",
+      "versionInfo": "ed1974ea83433eba7b2d95c5dcd9ac33cb847913",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2012, Samuel Neves <sneves@dei.uc.pt>",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0 OR Apache-2.0. src/3rdparty/blake2/qt_attribution.json SHA256 bab552307bdd03ed9a4cf7f8f1397c3d18d4dbee19ee576033284104785245be"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-doubleconversion",
+      "name": "Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles",
+      "versionInfo": "3.4.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2006-2012, the V8 project authors",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/double-conversion/qt_attribution.json SHA256 4d9c7505a7c12e4e6b57bbee63af926c861abb5515cdf802b8f3491e321146fe"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-easing",
+      "name": "Easing Equations by Robert Penner",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2001 Robert Penner",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/easing/qt_attribution.json SHA256 77d67a1db5882bb0b9a1278b014885bee45a4c059d1da9f835b6da5bc4b9c93d"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-emoji-segmenter",
+      "name": "Emoji Segmenter",
+      "versionInfo": "0.4.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2019 Google LLC",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/emoji-segmenter/qt_attribution.json SHA256 9a980fc0f9e478d2a7e9a571d4cd234c259aaf8e2ea3fb60a0a7cf02cc3c3700"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-forkfd",
+      "name": "forkfd",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2016 Intel Corporation\nCopyright (C) 2015 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/forkfd/qt_attribution.json SHA256 525fd890017a3966f542da42a9ff0ca2a0d71bc45f80a4871de3e0bd0f612612"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-freetype",
+      "name": "Freetype 2",
+      "versionInfo": "2.15.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2007-2014 Adobe Systems Incorporated\nCopyright (c) 2004-2026 Albert Chin-A-Young\nCopyright (c) 2018-2026 Armin Hasitzka, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2000 Computing Research Labs, New Mexico State University\nCopyright (c) 1996-2026 David Turner, Robert Wilhelm, Dominik Röttsches, and Werner Lemberg\nCopyright (c) 2004-2026 David Turner, Robert Wilhelm, Werner Lemberg and George Williams\nCopyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, and Moazin Khatti\nCopyright (c) 2008-2026 David Turner, Robert Wilhelm, Werner Lemberg, and suzuki toshiya\nCopyright (c) 2003-2026 David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2005-2026 David Turner\nCopyright (c) 2007-2026 Derek Clegg and Michael Toftdal\nCopyright (c) 2007 Dmitry Timoshkov for Codeweavers\nCopyright (c) 2001-2015 Francesco Zappa Nardelli\nCopyright (c) 2005, 2007, 2008, 2013 George Williams\nCopyright (c) 2013-2026 Google, Inc. Google Author(s) Behdad Esfahbod and Stuart Gill\nCopyright (c) 2013-2022 Google, Inc.\nCopyright (c) 2003 Huw D M Davies for Codeweavers\nCopyright (c) 2010-2026 Joel Klinghed\nCopyright (c) 1996-2026 Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2003-2026 Masatake YAMATO and Redhat K.K.\nCopyright (c) 2004-2026 Masatake YAMATO, Redhat K.K, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2019-2026 Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2009-2026 Oran Agra and Mickey Gabel\nCopyright (c) 2007-2026 Rahul Bhalerao <rahul.bhalerao@redhat.com>\nCopyright (c) 2002-2026 Roberto Alameda\nCopyright (c) 2015-2026 Werner Lemberg\nCopyright (c) 2004-2026 suzuki toshiya, Masatake YAMATO, Red Hat K.K., David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2019 nyorain\nCopyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, George Williams, and Dominik Röttsches\nCopyright (C) 2009, 2023  Red Hat, Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration FTL OR GPL-2.0-only. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-freetype-zlib",
+      "name": "Freetype 2 - zlib",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Zlib. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-freetype-bdf",
+      "name": "Freetype 2 - Bitmap Distribution Format (BDF) support",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2000 Computing Research Labs, New Mexico State University\nCopyright (c) 2001-2014 Francesco Zappa Nardelli",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-freetype-pcf",
+      "name": "Freetype 2 - Portable Compiled Format (PCF) support",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2001, 2012 David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2000-2014 Francesco Zappa Nardelli\nCopyright (c) 1990, 1994, 1998 The Open Group",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT AND MIT-open-group. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-android-gradle-wrapper",
+      "name": "Gradle wrapper",
+      "versionInfo": "9.5.1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2025 Gradle Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/gradle/qt_attribution.json SHA256 06ab470b6b136cbc3486068995ff3c6abf2b27a999031032121cd0f0602fc487"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-harfbuzz-ng",
+      "name": "HarfBuzz-NG",
+      "versionInfo": "15.2.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2010-2022  Google, Inc.\nCopyright © 2015-2020  Ebrahim Byagowi\nCopyright © 2019,2020  Facebook, Inc.\nCopyright © 2012,2015  Mozilla Foundation\nCopyright © 2011  Codethink Limited\nCopyright © 2008,2010  Nokia Corporation and/or its subsidiary(-ies)\nCopyright © 2009  Keith Stribley\nCopyright © 2011  Martin Hosken and SIL International\nCopyright © 2007  Chris Wilson\nCopyright © 2005,2006,2020,2021,2022,2023  Behdad Esfahbod\nCopyright © 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.\nCopyright © 1998-2005  David Turner and Werner Lemberg\nCopyright © 2016  Igalia S.L.\nCopyright © 2022  Matthias Clasen\nCopyright © 2018,2021  Khaled Hosny\nCopyright © 2018,2019,2020  Adobe, Inc\nCopyright © 2013-2015  Alexei Podtelezhnikov",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/harfbuzz-ng/qt_attribution.json SHA256 6143799e605de0c4ca9be04c305522376c613430ae967da10e07925af874d7bc"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-icc-srgb-color-profile",
+      "name": "sRGB color profile icc file",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright International Color Consortium, 2015",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration LicenseRef-ICC-License. src/3rdparty/icc/qt_attribution.json SHA256 509da9bd2b3f769c730aa4627b1080d65f39b0ecd4130111c9e1122e13cd35b5"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-libjpeg",
+      "name": "LibJPEG-turbo",
+      "versionInfo": "3.2.2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration IJG AND BSD-3-Clause. src/3rdparty/libjpeg/qt_attribution.json SHA256 1c5294f7094a46afbd99f01541430e922b5fa413a2fc78e034bb0d3a1bd25a3e"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-libpng",
+      "name": "LibPNG",
+      "versionInfo": "1.6.59",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 1995-2026 The PNG Reference Library Authors\nCopyright (c) 2000-2026 Cosmin Truta\nCopyright (c) 1998-2018 Glenn Randers-Pehrson\nCopyright (c) 1996-1997 Andreas Dilger\nCopyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.\nCopyright (c) 2000-2017 Simon-Pierre Cadieux\nCopyright (c) 2000-2017 Eric S. Raymond\nCopyright (c) 2000-2017 Mans Rullgard\nCopyright (c) 2000-2017 Gilles Vollant\nCopyright (c) 2000-2017 James Yu\nCopyright (c) 2000-2017 Mandar Sahastrabuddhe\nCopyright (c) 1998-2000 Tom Lane\nCopyright (c) 1998-2000 Willem van Schaik\nCopyright (c) 1996-1997 John Bowler\nCopyright (c) 1996-1997 Kevin Bracey\nCopyright (c) 1996-1997 Sam Bushell\nCopyright (c) 1996-1997 Magnus Holmgren\nCopyright (c) 1996-1997 Greg Roelofs\nCopyright (c) 1996-1997 Tom Tanner\nCopyright (c) 1995-1996 Dave Martindale\nCopyright (c) 1995-1996 Paul Schmidt\nCopyright (c) 1995-1996 Tim Wegner",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Libpng AND libpng-2.0. src/3rdparty/libpng/qt_attribution.json SHA256 d7a1209c297b35d694bf2094dc79fd9f708e2ba741caf8efe8d1bccfc47d513e"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-psl-data",
+      "name": "The Public Suffix List",
+      "versionInfo": "2026-05-14_08-35-31_UTC",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "The list was originally provided by Jo Hermans <jo.hermans@gmail.com>.\nIt is now maintained on github (https://github.com/publicsuffix/list).",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MPL-2.0. src/3rdparty/libpsl/qt_attribution.json SHA256 ae227b5f2cf40511fe1a84d4c752f4005917b7eeb44e7c4495b1403c27cc3647"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-libpsl",
+      "name": "libpsl - C library to handle the Public Suffix List",
+      "versionInfo": "664f3dc85259ec65e30248a61fa1c45b7b0e4c3f",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2014-2016 The Chromium Authors. All rights reserved.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/libpsl/qt_attribution.json SHA256 ae227b5f2cf40511fe1a84d4c752f4005917b7eeb44e7c4495b1403c27cc3647"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-md4",
+      "name": "MD4",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Written by Alexander Peslyak - better known as Solar Designer <solar@openwall.com> - in 2001, and placed in the public domain. There's absolutely no warranty.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/md4/qt_attribution.json SHA256 34bda63a2fcc23c83f2e5364ccd394553b4baa505b1f79ded9cc2161c56a9b4c"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-md4c",
+      "name": "MD4C",
+      "versionInfo": "0.6.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2016-2026 Martin Mitáš",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/md4c/qt_attribution.json SHA256 f5e9ca33ff2ca3e1bd7e8540255e1209f82b993bc7a3a57c1b2c8c5231e44d32"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-md5",
+      "name": "MD5",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Written by Colin Plumb in 1993, no copyright is claimed. Ian Jackson <ian@chiark.greenend.org.uk>.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/md5/qt_attribution.json SHA256 20b0f1b17ccd1bd5e8d763b1cdca4b095b8f0c037644b5ee18154536b7d8425e"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-pcre2",
+      "name": "PCRE2",
+      "versionInfo": "10.50",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 1997-2007 University of Cambridge\nCopyright (c) 2007-2024 Philip Hazel\nCopyright (c) 2010-2024 Zoltan Herczeg",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception. src/3rdparty/pcre2/qt_attribution.json SHA256 66c994cd9349af2cd329abed1b02793145b157dd9a24e3264f0f1247aee4122a"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-pcre2-sljit",
+      "name": "PCRE2 - Stack-less Just-In-Time Compiler",
+      "versionInfo": "10.50",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright Zoltan Herczeg",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-2-Clause. src/3rdparty/pcre2/qt_attribution.json SHA256 66c994cd9349af2cd329abed1b02793145b157dd9a24e3264f0f1247aee4122a"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-pixman",
+      "name": "Pixman",
+      "versionInfo": "0.17.12",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2009 Nokia Corporation",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/pixman/qt_attribution.json SHA256 f1dc159b63bf84a4c9c367e8ff79aa748b63f5fc622d5080c0a7ddd98ddc7ac7"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-rfc6234",
+      "name": "Secure Hash Algorithms SHA-384 and SHA-512",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2011 IETF Trust and the persons identified as authors of the code.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/rfc6234/qt_attribution.json SHA256 fa24413bdc5015fc7fc84297fa17d4c8a598f8f7c76b9495a6e6b26a77b4a324"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-sha1",
+      "name": "Secure Hash Algorithm SHA-1",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) Dominik Reichl <dominik.reichl@t-online.de>\nCopyright (C) 2016 The Qt Company Ltd",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration LicenseRef-SHA1-Public-Domain. src/3rdparty/sha1/qt_attribution.json SHA256 53cab2c771f7f7ffbf6a58ff759e5846b746e91d98dfe467d5145edf8cd7d306"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-sha3-endian",
+      "name": "Secure Hash Algorithm SHA-3 - brg_endian",
+      "versionInfo": "1.0.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 1998-2013, Brian Gladman, Worcester, UK. All rights reserved.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-2-Clause. src/3rdparty/sha3/qt_attribution.json SHA256 d904a6c21c150d9cac693c0806a469480306cb4e5879cc13c994fbadba71a56e"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-sha3-keccak",
+      "name": "Secure Hash Algorithm SHA-3 - Keccak",
+      "versionInfo": "3.2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Guido Bertoni, Joan Daemen, Michaël Peeters and Gilles Van Assche.\nTo the extent possible under law, the implementers have waived all copyright\nand related or neighboring rights to the source code in this file.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/sha3/qt_attribution.json SHA256 d904a6c21c150d9cac693c0806a469480306cb4e5879cc13c994fbadba71a56e"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-siphash",
+      "name": "SipHash Algorithm",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2012-2014 Jean-Philippe Aumasson\nCopyright (C) 2012-2014 Daniel J. Bernstein <djb@cr.yp.to>\nCopyright (C) 2016 Intel Corporation",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/siphash/qt_attribution.json SHA256 8614947dfc0ca1d21aad2f88b4400598262ab8c08aa87c4f7acc0c2de6e5619e"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-sqlite",
+      "name": "SQLite",
+      "versionInfo": "3.55.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "The authors disclaim copyright to the source code. However, a license can be obtained if needed.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration blessing. src/3rdparty/sqlite/qt_attribution.json SHA256 d6c587c74764e15dde1dfcb2a358bd2053de2fcc43e3c67ab845adeffc8cf405"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-tinycbor",
+      "name": "TinyCBOR",
+      "versionInfo": "7.1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2015-2026 Intel Corporation",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/tinycbor/qt_attribution.json SHA256 478f9baa379a9294439750f1e30b0f242a3e21b3a22b7794dc64b7f02d8ffd5f"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-dejayvu",
+      "name": "DejaVu Fonts",
+      "versionInfo": "2.37",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2003 by Bitstream, Inc\nCopyright (c) 2006 by Tavmjong Bah\n(c) American Mathematical Society",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Bitstream-Vera. src/3rdparty/wasm/qt_attribution.json SHA256 2019d37665bfb2ce7d4931d0bdf7427ea178919399cf37c0fef14a229144936b"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-appmenu",
+      "name": "Wayland KDE DBus Menu Protocol",
+      "versionInfo": "1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2017 David Edmundson",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration LGPL-2.1-or-later. src/3rdparty/wayland/protocols/appmenu/qt_attribution.json SHA256 b7200f7fdfd2223aaecbd9b2ec8e4145eebe4f0b376ffbcb3859154661fb1095"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-color-management-protocol",
+      "name": "Wayland Color Management Protocol",
+      "versionInfo": "1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2019 Sebastian Wick\nCopyright 2019 Erwin Burema\nCopyright 2020 AMD\nCopyright 2020-2024 Collabora, Ltd.\nCopyright 2024 Xaver Hugl\nCopyright 2022-2025 Red Hat, Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/color-management/qt_attribution.json SHA256 6081490578a0a5ff17e450a3f9a05a36a3433de0832f1b2b497ca3c8ec1f9ba9"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-cutout-protocol",
+      "name": "Wayland Display Cutouts Protocol",
+      "versionInfo": "experimental V1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2026 Phosh.mobi e.V.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/cutouts/qt_attribution.json SHA256 9c8f3750d692f0a9009319e205dbb56d5a2c2c5fd95809734e6b083134555fb9"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-fractional-scale-v1",
+      "name": "Wayland Fractional Scale Protocol",
+      "versionInfo": "1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2022 Kenny Levinsen",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/fractional-scale/qt_attribution.json SHA256 bf87b7dc5bf42e91c9d98ad2a109d197141aaebffe563ab247dd771e0b9b07c8"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-fullscreen-protocol",
+      "name": "Wayland Fullscreen Shell Protocol",
+      "versionInfo": "unstable v1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2016 Yong Bakos\nCopyright © 2015 Jason Ekstrand\nCopyright © 2015 Jonas Ådahl",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/fullscreen-shell/qt_attribution.json SHA256 24ebba6014034dcf2c9a23a5b1085dc9708eaa81c021dfe51ba3f6b51ba788a7"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-linux-dmabuf-v1",
+      "name": "Wayland Linux Dmabuf V1 Protocol",
+      "versionInfo": "v1, version 5",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2014, 2015 Collabora, Ltd.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json SHA256 6dd0dbdb4e0fba8ac2a17700e462f1f2df53e4fe14a5ac6168ca4bc2c594cea5"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-linux-dmabuf-unstable-v1",
+      "name": "Wayland Linux Dmabuf Unstable V1 Protocol",
+      "versionInfo": "unstable v1, version 3",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2014, 2015 Collabora, Ltd.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json SHA256 6dd0dbdb4e0fba8ac2a17700e462f1f2df53e4fe14a5ac6168ca4bc2c594cea5"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-pointer-gestures-protocol",
+      "name": "Wayland Pointer Gestures Protocol",
+      "versionInfo": "unstable v1, version 2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2015, 2016 Red Hat",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/pointer-gestures/qt_attribution.json SHA256 3c85ce329ccb30c469aa3f3c71596eb915c9cccd645ac1192d94a8fe548556b7"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-pointer-warp-protocol",
+      "name": "Wayland Pointer Warp Protocol",
+      "versionInfo": "version 1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2024 Neal Gompa\nCopyright © 2024 Xaver Hugl\nCopyright © 2024 Matthias Klumpp\nCopyright © 2024 Vlad Zahorodnii",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/pointer-warp/qt_attribution.json SHA256 3eb309adae44fe120dab08dca8c4df57a34ac347ecf1764cafdd7542cd0a0a11"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-presentation-time.xml",
+      "name": "Presentation Time Protocol",
+      "versionInfo": "1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2013, 2014 Collabora, Ltd.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/presentation-time/qt_attribution.json SHA256 c3af7f51726c7584d5e8ad74a29813d66cac6a215a9675da7cfc9a42f15c2d0a"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-scaler-protocol",
+      "name": "Wayland Scaler Protocol",
+      "versionInfo": "2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2013-2014 Collabora, Ltd.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/scaler/qt_attribution.json SHA256 8b7751412fc26d70f641d6bad9c6aadd406317cbf17359ffcc58651f58aa2fca"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-session-management-protocol",
+      "name": "Wayland Session Management Protocol",
+      "versionInfo": "experimental V1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2018 Mike Blumenkrantz\nCopyright 2018 Samsung Electronics Co., Ltd\nCopyright 2018 Red Hat Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/session-management/qt_attribution.json SHA256 23b07636c4bbaae01b94b11041d8664e8b7e21038a6a4860af0abed2ff2a4d8a"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-tablet-protocol",
+      "name": "Wayland Tablet Protocol",
+      "versionInfo": "unstable v2, version 1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2014 © Stephen \"Lyude\" Chandler Paul\nCopyright 2015-2016 © Red Hat, Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/tablet/qt_attribution.json SHA256 a46626dbac8fc1f57d5b34eb077425fc402fc0767b75ec06578e1465502883b5"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-text-input-unstable-v1",
+      "name": "Wayland Text Input Protocol v1",
+      "versionInfo": "unstable v1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2012, 2013 Intel Corporation",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/text-input/v1/qt_attribution.json SHA256 882ac88020f0ecaea6d991f7e8d292542c9422592ede0396c4d217f040ef6a54"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-text-input-unstable-v2",
+      "name": "Wayland Text Input Protocol v2",
+      "versionInfo": "unstable v2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2012, 2013 Intel Corporation\nCopyright © 2015, 2016 Jan Arne Petersen",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration HPND. src/3rdparty/wayland/protocols/text-input/v2/qt_attribution.json SHA256 197d9edcc6fb17d7bc2b230f7061ce0d2ef90fa4291c86e87ae2817e8f2809fe"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-text-input-unstable-v3",
+      "name": "Wayland Text Input Protocol",
+      "versionInfo": "unstable v3",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2012, 2013 Intel Corporation\nCopyright © 2015, 2016 Jan Arne Petersen\nCopyright © 2017, 2018 Red Hat, Inc.\nCopyright © 2018       Purism SPC",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/text-input/v3/qt_attribution.json SHA256 476225d10cb5789d993c38335c6cc442fdc19a8d91f1ceb7a3ddb50414a8e68a"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-viewporter-protocol",
+      "name": "Wayland Viewporter Protocol",
+      "versionInfo": "1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2013-2016 Collabora, Ltd.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/viewporter/qt_attribution.json SHA256 95139e441967bc289d174078f1ca0485363e8405bd8d06eb9946356c09c0a5e4"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-protocol",
+      "name": "Wayland Protocol",
+      "versionInfo": "1.24.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2008-2011 Kristian Høgsberg\nCopyright © 2010-2011 Intel Corporation\nCopyright © 2012-2013 Collabora, Ltd.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wayland/qt_attribution.json SHA256 d2b263d97853d72128987f55fb912fc197f488de003a8e4bbc53cae2549d0e6e"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-eglstream-controller",
+      "name": "Wayland EGLStream Controller Protocol",
+      "versionInfo": "1.1.1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2017, NVIDIA CORPORATION. All rights reserved.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wl-eglstream/qt_attribution.json SHA256 2432510e17446887decd1fc58770aeeef060aff5331a8bfec7fb668555f3b347"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wlr-data-control-unstable-v1-protocol",
+      "name": "Wlr Data Control Unstable V1 Protocol",
+      "versionInfo": "2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2018 Simon Ser\nCopyright © 2019 Ivan Molodetskikht",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wlr-data-control/qt_attribution.json SHA256 433a74149249d01d946d86aa0d88d30bc755523f1a978f640f6142e9c8fa1035"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-primary-selection-protocol",
+      "name": "Wayland Primary Selection Protocol",
+      "versionInfo": "1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2015, 2016 Red Hat",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wp-primary-selection/qt_attribution.json SHA256 14586c06e09439e9c2b7719766f68e219d0ff0231811e13e44f4587dabf52707"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-xdg-activation",
+      "name": "Wayland xdg-activation Protocol",
+      "versionInfo": "unstable v1, version 1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2020 Aleix Pol Gonzalez &lt;aleixpol@kde.org&gt;\nCopyright © 2020 Carlos Garnacho &lt;carlosg@gnome.org&gt;",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-activation/qt_attribution.json SHA256 8f13cfd4c78a2f116d3e674c329d3d211b647d80190e7a95493528cd6dedbd89"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-xdg-decoration-protocol",
+      "name": "Wayland xdg-decoration Protocol",
+      "versionInfo": "unstable v1, version 1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2018 Simon Ser",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-decoration/qt_attribution.json SHA256 b8d9102ff3c7eccd840f7d5332d072e41e95eb055a8a9f2e3719a83005879c86"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-xdg-dialog-v1",
+      "name": "Wayland Dialog Protocol",
+      "versionInfo": "1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2023 Carlos Garnacho",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-dialog/qt_attribution.json SHA256 c7918fb63ad5be29e9a95db3464a7832224c7d904d21617ccfc689e6b0ab04c0"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-xdg-foreign-unstable-v2",
+      "name": "Wayland XDG Foreign Protocol",
+      "versionInfo": "1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2015-2016 Red Hat Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-foreign/qt_attribution.json SHA256 0ed6fbddba411b647bbe895b6e7a842c2a884905206888c0b4df6b6cd3bb9f79"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-xdg-output-protocol",
+      "name": "Wayland XDG Output Protocol",
+      "versionInfo": "unstable v1, version 3",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2017 Red Hat Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-output/qt_attribution.json SHA256 c5e4f132de8d08a75af02682bba3a9349a00f49b773e23ef5543648209b76658"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-xdg-shell-protocol",
+      "name": "Wayland XDG Shell Protocol",
+      "versionInfo": "1.18",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2008-2013 Kristian Høgsberg\nCopyright © 2013      Rafael Antognolli\nCopyright © 2013      Jasper St. Pierre\nCopyright © 2010-2013 Intel Corporation\nCopyright © 2015-2017 Samsung Electronics Co., Ltd\nCopyright © 2015-2017 Red Hat Inc.\n",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-shell/qt_attribution.json SHA256 e1367b44fe28fce2eee7656cda75203f4102662bb6aa370b3c9f3eb5a2cc3f82"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-xdg-system-bell-protocol",
+      "name": "Wayland XDG System Bell Protocol",
+      "versionInfo": "1.18",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2016, 2023 Red Hat\n",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-system-bell/qt_attribution.json SHA256 43a10e6b73a26d9c75e99447f5e731d170047ed2e709878e61eb83f6453cb3da"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wayland-xdg-toplevel-icon-protocol",
+      "name": "Wayland xdg-toplevel-icon Protocol",
+      "versionInfo": "version 1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2024 Matthias Klumpp 2024 David Edmundson",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-toplevel-icon/qt_attribution.json SHA256 2e022951f22a56051a099b9045f4fb0c569daa896a218d23f47b0dac3e905c04"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-wintab",
+      "name": "Wintab API",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 1991-1998 by LCS/Telegraphics.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration LicenseRef-Lcs-Telegraphics. src/3rdparty/wintab/qt_attribution.json SHA256 b879ea91b719531d45e1cfe33d2241d060a9260200bd91a09ada074b16063f9c"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-xcb-xinput",
+      "name": "XCB-XInput",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2001-2006 Bart Massey, Jamey Sharp, and Josh Triplett.\nCopyright (C) 2006 Peter Hutterer\nCopyright (C) 2013 Daniel Martin",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/xcb/qt_attribution.json SHA256 8bae8861957bc0168d586d24da6e8e93edceb11796811c5f614d211f4674d437"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-zlib",
+      "name": "Data Compression Library (zlib)",
+      "versionInfo": "1.4",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "(C) 1995-2026 Jean-loup Gailly and Mark Adler",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Zlib. src/3rdparty/zlib/qt_attribution.json SHA256 b3e85ee159e0767e8b2307e54793bbb5958393f1a388fb4571349cc9f6a64d42"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-tlexpected",
+      "name": "tl::expected",
+      "versionInfo": "41d3e1f48d682992a2230b2a715bca38b848b269",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "To the extent possible under law, Sy Brand has waived all copyright and related or neighboring rights to the expected library. This work is published from: United Kingdom.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/corelib/global/qt_attribution.json SHA256 64698063a65a1502b986bd61163b5eb9c6bde87f93feb28e4eab43ff07a4f10a"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-qeventdispatcher-cf",
+      "name": "QEventDispatcher on macOS",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2007-2008, Apple, Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/corelib/kernel/qt_attribution.json SHA256 27bb1f28d336f1f8f6d44689f28cb650f0844cc82672e36ae168d0716783fad5"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-tika-mimetypes",
+      "name": "Apache Tika MimeType Definitions",
+      "versionInfo": "dc9885ce44e0b97e9fde6ac6c9da46671a50ba6b",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2026 The Apache Software Foundation",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/corelib/mimetypes/3rdparty/qt_attribution.json SHA256 ca4ab9dd55050b93885b2ac53c8e1d453f25e5ee31f611330bf44ad17ba87265"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-unicode-character-database",
+      "name": "Unicode Character Database (UCD)",
+      "versionInfo": "36",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 1991-2025 Unicode, Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Unicode-3.0. src/corelib/text/qt_attribution.json SHA256 5b0c43c3c3f81ca9c566fc4934a71c312d967860a29da9034e737b53bfae5d74"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-unicode-cldr",
+      "name": "Unicode Common Locale Data & Rules (CLDR)",
+      "versionInfo": "v49",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2004-2025 Unicode, Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Unicode-3.0. src/corelib/text/qt_attribution.json SHA256 5b0c43c3c3f81ca9c566fc4934a71c312d967860a29da9034e737b53bfae5d74"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-libdbus-1-headers",
+      "name": "libdbus-1 headers",
+      "versionInfo": "1.13.12",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2002, 2003 CodeFactory AB\nCopyright (C) 2004, 2005 Red Hat, Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration AFL-2.1 OR GPL-2.0-or-later. src/dbus/qt_attribution.json SHA256 346532e1fb3bf653bc949408834c305646fc93f96650a2af9b2171d141c107ee"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-opengl-headers",
+      "name": "OpenGL Headers",
+      "versionInfo": "Revision 27684",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2013-2014 The Khronos Group Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/gui/opengl/qt_attribution.json SHA256 d05626e02386f22186b385b3ce2cd5a6431b84e2fc552c68f7133e38da552fc1"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-opengl-es2-headers",
+      "name": "OpenGL ES 2 Headers",
+      "versionInfo": "Revision 27673",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2013-2014 The Khronos Group Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/gui/opengl/qt_attribution.json SHA256 d05626e02386f22186b385b3ce2cd5a6431b84e2fc552c68f7133e38da552fc1"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-grayraster",
+      "name": "Anti-aliasing rasterizer from FreeType 2",
+      "versionInfo": "2.15.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2000-2026 by David Turner, Robert Wilhelm, and Werner Lemberg.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration FTL OR GPL-2.0-only. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-smooth-scaling-algorithm",
+      "name": "Smooth Scaling Algorithm",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2004, 2005 Daniel M. Duley.\n(C) Carsten Haitzler and various contributors.\n(C) Willem Monsuwe <willem@stack.nl>",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-2-Clause AND Imlib2. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-xserverhelper",
+      "name": "X Server helper",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 1987, 1988 X Consortium\nCopyright 1987, 1988 by Digital Equipment Corporation, Maynard, Massachusetts.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration X11 AND HPND. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-rhi-miniengine-d3d12-mipmap",
+      "name": "Mipmap generator for D3D12",
+      "versionInfo": "0aa79bad78992da0b6a8279ddb9002c1753cb849",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2015 Microsoft",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/gui/rhi/qt_attribution.json SHA256 59df3efb041ed346aa797602a76ef8d284e84c3cc6ace30967d6704fc65dbb47"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-aglfn",
+      "name": "Adobe Glyph List For New Fonts",
+      "versionInfo": "1.7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2002, 2003, 2005, 2006, 2008, 2010, 2015 Adobe Systems",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/gui/text/qt_attribution.json SHA256 7960234e4078c69003e4d9de24c1bf36c9370cfae8a1797ceb1501c4eec81e5d"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-xsvg",
+      "name": "XSVG",
+      "versionInfo": "0.2.1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright 2002 USC/Information Sciences Institute",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration HPND-sell-variant. src/gui/util/qt_attribution.json SHA256 f22b3f1eea5eb1b4065168ee96e60a45bbdd370373b1a31a67a1d990d9cf29d1"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-vulkan-xml-spec",
+      "name": "Vulkan API Registry",
+      "versionInfo": "1.4.308",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2015-2025 The Khronos Group Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0 OR MIT. src/gui/vulkan/qt_attribution.json SHA256 b4beb6ac27b066a6a71408da116fea60131c06ac9799c9763fe9cef28a76e7b9"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-cocoa-platform-plugin",
+      "name": "Cocoa Platform Plugin",
+      "versionInfo": "NOASSERTION",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2007-2008, Apple, Inc.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/plugins/platforms/cocoa/qt_attribution.json SHA256 27a435bfea96ca950f4a5ad6a82be7fe2a62bb4db0d8851e7a84fc5dce0c3ff3"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-cmake-runcmake-test-modules",
+      "name": "cmake-runcmake-test-modules",
+      "versionInfo": "3.31.5",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright © 2000-2024 Kitware, Inc. and Contributors",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/testinternal/3rdparty/cmake/qt_attribution.json SHA256 f194ea33cf9b0d44615a6fa9eb4d45e7796b50cb0a88cdadf5d9b15745bf52f0"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-catch2",
+      "name": "Catch2",
+      "versionInfo": "2.13.10",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2022 Two Blue Cubes Ltd. All rights reserved.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSL-1.0. src/testlib/3rdparty/catch2/qt_attribution.json SHA256 d8d231336b671a6a86f85c56356faead6820d4ffe14b851411aaae11d07ece13"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-cycle",
+      "name": "Cycle",
+      "versionInfo": "3.3.11",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (c) 2003, 2007-14 Matteo Frigo\nCopyright (c) 2003, 2007-14 Massachusetts Institute of Technology",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration MIT. src/testlib/3rdparty/cycle/qt_attribution.json SHA256 5b4c5fc477cd61b935983b93ec6d09b39a8f5644ea4fe5ac787c84583f521c7c"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-linuxperf",
+      "name": "Linux Performance Events",
+      "versionInfo": "7.0",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2008-2009, Linutronix GmbH, Thomas Gleixner <tglx@kernel.org>\nCopyright (C) 2008-2011, Red Hat, Inc., Ingo Molnar\nCopyright (C) 2008-2011, Red Hat, Inc., Peter Zijlstra",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration GPL-2.0-only WITH Linux-syscall-note. src/testlib/3rdparty/linux/qt_attribution.json SHA256 a69f1c5519995cb3e77d34a864d9a383b68d0d3304883ee28c6b14a7c4efbe50"
+    },
+    {
+      "SPDXID": "SPDXRef-QtBase-valgrind",
+      "name": "Valgrind",
+      "versionInfo": "3.25.1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2000-2017 Julian Seward\nCopyright (C) 2003-2017 Josef Weidendorfer.",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "comment": "Source candidate only. Upstream declaration BSD-4-Clause. src/testlib/3rdparty/valgrind/qt_attribution.json SHA256 202daf86588d8cded6c492d490cec190e5790796fff23ec5065b116b78e70fbc"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-CMST"
+    },
+    {
+      "spdxElementId": "SPDXRef-CMST",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-FTXUI"
+    },
+    {
+      "spdxElementId": "SPDXRef-CMST",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-SQLite"
+    },
+    {
+      "spdxElementId": "SPDXRef-CMST",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-macOS"
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OPTIONAL_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-CMST"
+    },
+    {
+      "spdxElementId": "SPDXRef-QtSvg",
+      "relationshipType": "OPTIONAL_DEPENDENCY_OF",
+      "relatedSpdxElement": "SPDXRef-CMST"
+    },
+    {
+      "spdxElementId": "SPDXRef-QtSvg",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-QtBase"
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-d3d12memoryallocator",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-vulkanmemoryallocator",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-android-native-style",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-blake2",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-doubleconversion",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-easing",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-emoji-segmenter",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-forkfd",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-freetype",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-freetype-zlib",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-freetype-bdf",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-freetype-pcf",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-android-gradle-wrapper",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-harfbuzz-ng",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-icc-srgb-color-profile",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-libjpeg",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-libpng",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-psl-data",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-libpsl",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-md4",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-md4c",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-md5",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-pcre2",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-pcre2-sljit",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-pixman",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-rfc6234",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-sha1",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-sha3-endian",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-sha3-keccak",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-siphash",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-sqlite",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-tinycbor",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-dejayvu",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-appmenu",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-color-management-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-cutout-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-fractional-scale-v1",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-fullscreen-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-linux-dmabuf-v1",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-linux-dmabuf-unstable-v1",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-pointer-gestures-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-pointer-warp-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-presentation-time.xml",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-scaler-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-session-management-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-tablet-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-text-input-unstable-v1",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-text-input-unstable-v2",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-text-input-unstable-v3",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-viewporter-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-eglstream-controller",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wlr-data-control-unstable-v1-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-primary-selection-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-xdg-activation",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-xdg-decoration-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-xdg-dialog-v1",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-xdg-foreign-unstable-v2",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-xdg-output-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-xdg-shell-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-xdg-system-bell-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wayland-xdg-toplevel-icon-protocol",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-wintab",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-xcb-xinput",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-zlib",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-tlexpected",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-qeventdispatcher-cf",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-tika-mimetypes",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-unicode-character-database",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-unicode-cldr",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-libdbus-1-headers",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-opengl-headers",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-opengl-es2-headers",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-grayraster",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-smooth-scaling-algorithm",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-xserverhelper",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-rhi-miniengine-d3d12-mipmap",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-aglfn",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-xsvg",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-vulkan-xml-spec",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-cocoa-platform-plugin",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-cmake-runcmake-test-modules",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-catch2",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-cycle",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-linuxperf",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    },
+    {
+      "spdxElementId": "SPDXRef-QtBase",
+      "relationshipType": "OTHER",
+      "relatedSpdxElement": "SPDXRef-QtBase-valgrind",
+      "comment": "Listed in source attribution metadata. Linkage unverified."
+    }
+  ],
+  "comment": "Runtime review snapshot plus Qt source candidates. Inclusion in a binary is unverified."
+}

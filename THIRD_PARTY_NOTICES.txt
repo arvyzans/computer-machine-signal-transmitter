@@ -1,0 +1,26 @@
+CMST developer build inventory
+
+FTXUI 5.0.0, Copyright (c) 2019 Arthur Sonzogni.
+MIT notice and full license text in licenses/FTXUI.txt. Retain with copies.
+
+SQLite is linked from macOS. Upstream public domain dedication:
+https://www.sqlite.org/copyright.html
+
+Apple system libraries are provided by macOS and are not copied into CMST.
+See DEPENDENCIES.md for the observed versions and scope of review.
+
+The installer includes user-supplied Sonic character art (installer/sonic.txt)
+and a resized derivative (installer/compact.txt). No redistribution permission
+has been verified. Do not publish the installer, repository or old archives
+containing this material until cleared or replaced.
+
+Local development dashboard only
+Qt Base and Qt SVG 6.14.0-alpha1, including Qt Core, Gui, Widgets, Svg,
+Cocoa and offscreen platform support. Copyright The Qt Company Ltd.
+and contributors. The reviewed Qt source headers include LGPL-3.0-only
+and GPL-3.0-only options. See licenses/LGPL-3.0-only.txt and
+licenses/GPL-3.0-only.txt in the development tree. These frameworks
+are not redistributed in the command-line package.
+
+The new command-line package uses original text artwork in radio.txt.
+It excludes the user-supplied character artwork described above.

@@ -1,0 +1,28 @@
+CM Signal Transmitter  |  macOS on Apple Silicon
+
+Extract the entire ZIP. To install in a directory you choose, double-click
+Enable cmst-installer.command once. Alternatively run ./cmst-installer --setup
+in this folder. Open a new terminal, cd into the destination directory and
+type cmst-installer. Press Enter to install here. Run ./cmst in this folder.
+Keep the .cmst-install receipt for updates and removal in this directory.
+The launcher remains usable after the extracted package moves.
+
+For the separate global transtart command, double-click Install CMST.command.
+Use a UTF-8 terminal at least 66 columns wide and 24 rows high.
+For the full artwork use 80 columns and 37 rows or more.
+
+Use the arrow keys or 1–5 to select an action. Enter runs it. Q exits.
+Install copies CMST to ~/.local/bin/transtart and configures your shell.
+Zsh uses .zshenv, Bash uses its login profile and Fish uses fish_add_path.
+Select Launch or run transtart in a new terminal. Try simulation without
+granting Wi-Fi access. Live monitoring requires authorization and calibration.
+
+Verify compares the installed file with the included app. It does not
+authenticate the publisher. This package is not notarized by Apple.
+Repair reinstalls this release. Uninstall requires confirmation, removes
+only a matching managed copy and keeps shell settings and CMST data.
+Keep this folder for maintenance.
+
+This development ZIP contains the terminal application only. The optional
+Qt dashboard requires a separate build. No project distribution license
+has been finalized. Keep this build private.
