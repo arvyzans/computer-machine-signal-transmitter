@@ -1,6 +1,6 @@
 CM Signal Transmitter (CMST)
 Copyright (C) 2027 Computer Machine Open Source and CMST contributors
-GPL-3.0-only. See COPYRIGHT and LICENSE. Pip, the radio robot, is original
+GPL-3.0-only. See COPYRIGHT and LICENSE. Pip, the ASCII fish, is original
 CMST terminal art in installer/radio.txt and installer/compact.txt.
 
 TERMINAL

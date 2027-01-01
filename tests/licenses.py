@@ -28,5 +28,5 @@ assert result.returncode == 1 and "Release blocked by unresolved license review"
 for file,width,height in [("radio.txt",44,29),("compact.txt",28,15)]:
     lines = (root/"installer"/file).read_text().splitlines()
     assert len(lines)<=height and max(map(len,lines))<=width
-    assert all(line.isprintable() for line in lines)
+    assert all(line.isascii() and line.isprintable() for line in lines)
     assert "PIP" in "".join(lines).replace(" ","")

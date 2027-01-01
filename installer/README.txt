@@ -24,7 +24,7 @@ only a matching managed copy and keeps shell settings and CMST data.
 Keep this folder for maintenance.
 
 These instructions apply to a local terminal build. The optional
-Qt dashboard requires a separate build. Pip is the CMST radio robot.
+Qt dashboard requires a separate build. Pip is the CMST ASCII fish.
 CMST and Pip are licensed under GNU GPL version 3 only, without warranty.
 See COPYRIGHT, LICENSE and THIRD_PARTY_NOTICES.txt. For a launcher made
 before this update, repeat setup to replace its embedded artwork.

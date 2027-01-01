@@ -20,9 +20,11 @@ Run `./build/cmst gui` from a GUI-enabled build. The app starts idle with Simula
 
 ## License
 
-Copyright (C) 2027 Computer Machine Open Source and CMST contributors. CMST and Pip, its radio robot mascot, are free software under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`), without warranty. See [COPYRIGHT](COPYRIGHT), [third-party notices](THIRD_PARTY_NOTICES.txt) and the [dependency review](DEPENDENCIES.md).
+Copyright (C) 2027 Computer Machine Open Source and CMST contributors. CMST and Pip, its ASCII fish mascot, are free software under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`), without warranty. See [COPYRIGHT](COPYRIGHT), [third-party notices](THIRD_PARTY_NOTICES.txt) and the [dependency review](DEPENDENCIES.md).
 
 ## Install into the current directory
+
+The installer displays Pip the ASCII fish in [full](installer/radio.txt) or [compact](installer/compact.txt) form depending on terminal size. If you previously installed the robot version, rerun `./cmst-installer --setup` to refresh the embedded artwork.
 
 Once per account, double-click **Enable cmst-installer.command** or run `./cmst-installer --setup` from a built project or an extracted terminal ZIP. This creates a self-contained launcher in `~/.local/bin`. It configures the current login shell if needed. Open a new terminal, then choose any writable directory.
 

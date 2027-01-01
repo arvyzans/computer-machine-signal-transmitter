@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Redrew Pip as an ASCII fish for both installer layouts.
+
 ## v0.1.0-alpha.1
 
 First source-only preview. See [release notes](RELEASE.md) before using live monitoring.

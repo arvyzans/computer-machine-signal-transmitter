@@ -9,7 +9,7 @@ Observed in the local ARM64 Release build on 2027-01-01. This inventory includes
 | macOS 27.3.1, SDK 27.3 | Foundation, CoreFoundation, CoreWLAN, Network, libc++, libSystem and libobjc from the OS | Dynamic system components. No SDK redistribution. Individual Apple license review pending. |
 | Build and tests | Apple Clang 21.0.0, CMake 4.5.2, shell scripts, Python 3 and optional Fish | External tools. Python backup uses the standard library and its own SQLite binding. Toolchain, Gitleaks and Actions transitive review pending. |
 | AHEasing | Easing functions from the pinned FTXUI animation.cpp. Confirmed QuadraticIn and CubicOut symbols with nm | [WTFPL version 2](https://spdx.org/licenses/WTFPL.html). Retain [Auerhaus notice](licenses/AHEasing.txt). |
-| Installer | Pip, an original text-mode radio robot created for CMST. Full and compact drawings in installer/radio.txt and installer/compact.txt | GPL-3.0-only with CMST. No external font or image asset. |
+| Installer | Pip, an original ASCII fish created for CMST. Full and compact drawings in installer/radio.txt and installer/compact.txt | GPL-3.0-only with CMST. No external font or image asset. |
 
 ## Rebuild and provenance
 
