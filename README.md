@@ -2,7 +2,9 @@
 
 Computer Machine Open Source · **v0.1.0-alpha.1** · macOS ARM64 · GPL-3.0-only
 
-> **Experimental source release.** Start with simulation. Wi-Fi signal changes cannot identify people or establish that an intrusion occurred. Do not rely on CMST for alarms or safety decisions. Local records and backups are unencrypted. Use only networks you are authorized to monitor.
+**Ready for public release as a source-only alpha.** See [release scope](RELEASE.md#release-scope) for what to publish.
+
+> **Experimental software.** Start with simulation. Wi-Fi signal changes cannot identify people or establish that an intrusion occurred. Do not rely on CMST for alarms or safety decisions. Local records and backups are unencrypted. Use only networks you are authorized to monitor.
 
 [Build and test](#build-and-test) · [Alpha notes and limitations](RELEASE.md) · [Report a security issue](SECURITY.md)
 

@@ -2,6 +2,10 @@
 
 **Experimental macOS ARM64 source preview.** Start with simulation. This release provides source, build instructions and tests. It includes no precompiled executable, signed app, dependency checkout or installation package.
 
+## Release scope
+
+**CMST v0.1.0-alpha.1 is ready for public release as a source-only alpha.** Publish the clean, single-commit snapshot. Keep the development repository private because earlier commits contain retired artwork. Compiled installers and app bundles still require separate review.
+
 ## Try it
 
 Follow [Build and test](README.md#build-and-test) with Apple Command Line Tools, CMake, Git and the pinned FTXUI source. Python 3 enables additional tests. From a terminal build, run the following commands to try a synthetic signal without granting Wi-Fi access.
