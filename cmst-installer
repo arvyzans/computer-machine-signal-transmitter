@@ -47,11 +47,7 @@ trap 'exit 130' INT TERM HUP
 /bin/mkdir "$work/build" "$work/installer"
 LAUNCHER
   files=('Install CMST.command' build/cmst)
-  if [[ -f "$root/installer/sonic.txt" ]]; then
-    files+=(installer/sonic.txt installer/compact.txt)
-  else
-    files+=(installer/radio.txt)
-  fi
+  files+=(installer/radio.txt installer/compact.txt)
   for file in "${files[@]}"; do
     printf '/usr/bin/base64 -D > "$work/%s" <<\x27CMST_DATA\x27\n' "$file"
     /usr/bin/base64 -i "$root/$file" -b 76

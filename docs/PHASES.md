@@ -17,7 +17,7 @@ Status reflects checks performed on this workspace. No release is certified. The
 | 11 Terminal | Numeric administration, devices, topology, traffic, gui and existing signal workflows | Installed standalone command requires a sibling app for GUI launch |
 | 12 Communication | Disabled, no service or listener | Requires stable monitoring, separate authorization and security design |
 | 13 Defensive environment | Disabled, outside production | Requires independent authorization and verified isolation. No honeypot implemented. |
-| 14 Release | Local ARM64 builds, checksum, development CLI ZIP and installer tests | Approved project license, verified stable Qt, deployment, signing, notarization, performance and long-duration testing, full security review |
+| 14 Release | Local ARM64 builds, checksum, development CLI ZIP and installer tests | Verified stable Qt, deployment, signing, notarization, performance and long-duration testing, full security review |
 
 ## Verification
 

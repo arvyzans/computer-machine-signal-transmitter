@@ -17,10 +17,10 @@
       "versionInfo": "0.1.0",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "copyrightText": "NOASSERTION",
-      "comment": "Terminal and optional GUI development builds. Project license pending."
+      "licenseConcluded": "GPL-3.0-only",
+      "licenseDeclared": "GPL-3.0-only",
+      "copyrightText": "Copyright (C) 2027 Computer Machine Open Source and CMST contributors",
+      "comment": "Original project code, documentation and Pip artwork. See COPYRIGHT."
     },
     {
       "SPDXID": "SPDXRef-FTXUI",
@@ -28,10 +28,10 @@
       "versionInfo": "5.0.0",
       "downloadLocation": "git+https://github.com/ArthurSonzogni/FTXUI.git@cdf28903a7781f97ba94d30b79c3a4b0c97ccce7",
       "filesAnalyzed": false,
-      "licenseConcluded": "MIT",
+      "licenseConcluded": "MIT AND WTFPL",
       "licenseDeclared": "MIT",
       "copyrightText": "Copyright (c) 2019 Arthur Sonzogni.",
-      "comment": "Static component, dom and screen libraries."
+      "comment": "MIT project with separately licensed AHEasing functions in animation.cpp."
     },
     {
       "SPDXID": "SPDXRef-SQLite",
@@ -64,7 +64,7 @@
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "comment": "Core, Gui, Widgets and platform support. Existing local build, not included in terminal ZIP. See DEPENDENCIES.md."
+      "comment": "Core, Gui, Widgets, DBus and platform support. Local development only."
     },
     {
       "SPDXID": "SPDXRef-QtSvg",
@@ -76,6 +76,16 @@
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
       "comment": "SVG generation. Existing local build, not included in terminal ZIP. See DEPENDENCIES.md."
+    },
+    {
+      "SPDXID": "SPDXRef-AHEasing",
+      "name": "AHEasing functions in FTXUI",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "WTFPL",
+      "licenseDeclared": "WTFPL",
+      "copyrightText": "Copyright (c) 2011, Auerhaus Development, LLC",
+      "comment": "Embedded in FTXUI 5.0.0 src/ftxui/component/animation.cpp. Standalone version unknown."
     }
   ],
   "relationships": [
@@ -113,6 +123,11 @@
       "spdxElementId": "SPDXRef-QtSvg",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-QtBase"
+    },
+    {
+      "spdxElementId": "SPDXRef-FTXUI",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-AHEasing"
     }
   ]
 }

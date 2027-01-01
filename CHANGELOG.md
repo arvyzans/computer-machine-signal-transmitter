@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — GPLv3 and installer mascot
+
+- Adopted GPL-3.0-only for original CMST work, replaced both installer illustrations with Pip and added the AHEasing notice.
+- Reviewed terminal and dashboard dependencies separately and expanded SPDX evidence. Existing launchers require setup again to refresh their embedded art.
+
 ## Unreleased — shared protection
 
 - Bound native radio access to a private authorized store and verified local counter scope.

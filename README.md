@@ -6,7 +6,11 @@ CMST is a local Wi-Fi signal monitor with an independent terminal client and opt
 
 ## Desktop preview
 
-Run `./build/cmst gui` from a GUI-enabled build. The app starts idle with Simulation selected. See the [dashboard guide](docs/DASHBOARD.md), [phase status](docs/PHASES.md) and [security assessment](SECURITY.md). This development build depends on local Qt frameworks. The project license and public release are pending.
+Run `./build/cmst gui` from a GUI-enabled build. The app starts idle with Simulation selected. See the [dashboard guide](docs/DASHBOARD.md), [phase status](docs/PHASES.md) and [security assessment](SECURITY.md). This development build depends on local Qt frameworks. Public release is pending.
+
+## License
+
+Copyright (C) 2027 Computer Machine Open Source and CMST contributors. CMST and Pip, its radio robot mascot, are free software under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`), without warranty. See [COPYRIGHT](COPYRIGHT), [third-party notices](THIRD_PARTY_NOTICES.txt) and the [dependency review](DEPENDENCIES.md).
 
 ## Install into the current directory
 

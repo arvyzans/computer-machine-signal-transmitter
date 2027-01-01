@@ -31,6 +31,8 @@ cmst traffic [--count N]        Local interface rates with one-time consent
 cmst replay FILE [--count N]
 cmst inspect FILE | import FILE | export SESSION FILE
 cmst config [interval_ms|window_seconds|threshold|record_samples|retention_days|distance_mm VALUE]
+Copyright (C) 2027 Computer Machine Open Source and CMST contributors.
+GNU GPL version 3 only. Redistribution permitted under LICENSE. No warranty.
 The dashboard monitor uses A to acknowledge warnings and Q to stop.
 Live monitoring requires a clear-link calibration and six stable readings. Signal anomalies cannot identify people.
 )";

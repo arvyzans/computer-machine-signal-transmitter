@@ -6,7 +6,7 @@ The security boundary is the macOS account. The local grant is a preference, not
 
 Legacy monitor and doctor paths may log diagnostics and apply retention. The original live doctor displays addresses. Session and event summaries can persist with raw recording off. Fine-grained legacy grants, complete deletion controls, encrypted backup, resource limits for hostile imports, ACL review and race testing remain open. The default backup target is now Application Support. Older ignored workspace snapshots were left intact. Do not upload or distribute working directories.
 
-Release is blocked pending dependency and asset reviews, source license decision, signing and notarization review, hardware testing, long-run and concurrent revocation testing. Passing tests are not a security certification.
+Release is blocked pending dependency review, corresponding source preparation, signing and notarization review, hardware testing, long-run and concurrent revocation testing. Passing tests are not a security certification.
 
 ## Desktop development build
 

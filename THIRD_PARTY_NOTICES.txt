@@ -1,26 +1,37 @@
-CMST developer build inventory
+CM Signal Transmitter (CMST)
+Copyright (C) 2027 Computer Machine Open Source and CMST contributors
+GPL-3.0-only. See COPYRIGHT and LICENSE. Pip, the radio robot, is original
+CMST terminal art in installer/radio.txt and installer/compact.txt.
+
+TERMINAL
 
 FTXUI 5.0.0, Copyright (c) 2019 Arthur Sonzogni.
-MIT notice and full license text in licenses/FTXUI.txt. Retain with copies.
+Source files also credit Arthur Sonzogni, 2020–2023.
+The component, DOM and screen libraries use the MIT license.
+Retain the complete notice and terms in licenses/FTXUI.txt.
 
-SQLite is linked from macOS. Upstream public domain dedication:
+FTXUI's component/animation.cpp incorporates AHEasing functions.
+Copyright (c) 2011, Auerhaus Development, LLC. WTFPL version 2.
+See licenses/AHEasing.txt for the notice from the pinned FTXUI source.
+https://github.com/warrenm/AHEasing
+
+BOTH INTERFACES
+
+SQLite upstream is dedicated to the public domain.
 https://www.sqlite.org/copyright.html
+CMST links to the system copy supplied by Apple. No Apple framework,
+runtime, SDK or SQLite binary is bundled. Their respective terms apply.
 
-Apple system libraries are provided by macOS and are not copied into CMST.
-See DEPENDENCIES.md for the observed versions and scope of review.
+OPTIONAL LOCAL DASHBOARD
 
-The installer includes user-supplied Sonic character art (installer/sonic.txt)
-and a resized derivative (installer/compact.txt). No redistribution permission
-has been verified. Do not publish the installer, repository or old archives
-containing this material until cleared or replaced.
+Qt Base and Qt SVG 6.14.0-alpha1, including Core, Gui, Widgets, DBus,
+Svg and the Cocoa and offscreen platform plugins.
+Copyright The Qt Company Ltd., Intel Corporation and other contributors.
+The sampled Qt headers offer GPL-3.0-only among their alternatives.
+See licenses/GPL-3.0-only.txt and licenses/LGPL-3.0-only.txt.
+Qt frameworks and plugins are excluded from terminal distribution.
 
-Local development dashboard only
-Qt Base and Qt SVG 6.14.0-alpha1, including Qt Core, Gui, Widgets, Svg,
-Cocoa and offscreen platform support. Copyright The Qt Company Ltd.
-and contributors. The reviewed Qt source headers include LGPL-3.0-only
-and GPL-3.0-only options. See licenses/LGPL-3.0-only.txt and
-licenses/GPL-3.0-only.txt in the development tree. These frameworks
-are not redistributed in the command-line package.
-
-The new command-line package uses original text artwork in radio.txt.
-It excludes the user-supplied character artwork described above.
+The local Qt build contains object files for double-conversion, FreeType,
+HarfBuzz, libpng, MD4C and PCRE2. See DEPENDENCIES.md and sbom.spdx.json
+for the build evidence, source candidates and individual copyright notices.
+These records do not replace license texts for any future bundled Qt build.

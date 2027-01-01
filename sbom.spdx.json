@@ -3,12 +3,12 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "CMST-0.1.0-development-source-inventory",
-  "documentNamespace": "https://spdx.org/spdxdocs/cmst-9c9e6955-c97e-59bf-a5f0-4193d519a93a",
+  "documentNamespace": "https://spdx.org/spdxdocs/cmst-a8d2082e-c1c9-5941-9873-8e7981787fb4",
   "creationInfo": {
     "creators": [
       "Tool: CMST-license-audit-1"
     ],
-    "created": "2027-01-01T05:08:58Z"
+    "created": "2027-01-01T08:16:14Z"
   },
   "packages": [
     {
@@ -17,10 +17,10 @@
       "versionInfo": "0.1.0",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "copyrightText": "NOASSERTION",
-      "comment": "Terminal and optional GUI development builds. Project license pending."
+      "licenseConcluded": "GPL-3.0-only",
+      "licenseDeclared": "GPL-3.0-only",
+      "copyrightText": "Copyright (C) 2027 Computer Machine Open Source and CMST contributors",
+      "comment": "Original project code, documentation and Pip artwork. See COPYRIGHT."
     },
     {
       "SPDXID": "SPDXRef-FTXUI",
@@ -28,10 +28,10 @@
       "versionInfo": "5.0.0",
       "downloadLocation": "git+https://github.com/ArthurSonzogni/FTXUI.git@cdf28903a7781f97ba94d30b79c3a4b0c97ccce7",
       "filesAnalyzed": false,
-      "licenseConcluded": "MIT",
+      "licenseConcluded": "MIT AND WTFPL",
       "licenseDeclared": "MIT",
       "copyrightText": "Copyright (c) 2019 Arthur Sonzogni.",
-      "comment": "Static component, dom and screen libraries."
+      "comment": "MIT project with separately licensed AHEasing functions in animation.cpp."
     },
     {
       "SPDXID": "SPDXRef-SQLite",
@@ -64,7 +64,7 @@
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
       "copyrightText": "NOASSERTION",
-      "comment": "Core, Gui, Widgets and platform support. Existing local build, not included in terminal ZIP. See DEPENDENCIES.md."
+      "comment": "Core, Gui, Widgets, DBus and platform support. Local development only."
     },
     {
       "SPDXID": "SPDXRef-QtSvg",
@@ -78,15 +78,26 @@
       "comment": "SVG generation. Existing local build, not included in terminal ZIP. See DEPENDENCIES.md."
     },
     {
+      "SPDXID": "SPDXRef-AHEasing",
+      "name": "AHEasing functions in FTXUI",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "WTFPL",
+      "licenseDeclared": "WTFPL",
+      "copyrightText": "Copyright (c) 2011, Auerhaus Development, LLC",
+      "comment": "Embedded in FTXUI 5.0.0 src/ftxui/component/animation.cpp. Standalone version unknown."
+    },
+    {
       "SPDXID": "SPDXRef-QtBase-d3d12memoryallocator",
       "name": "D3D12 Memory Allocator",
       "versionInfo": "v3.1.0",
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2019-2026 Advanced Micro Devices, Inc. All rights reserved.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/D3D12MemoryAllocator/qt_attribution.json SHA256 ad36f74f9d5bb4c2a5d7bce97507711452a2089c1f4f673473bf75d17851f381"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/D3D12MemoryAllocator/qt_attribution.json SHA256 ad36f74f9d5bb4c2a5d7bce97507711452a2089c1f4f673473bf75d17851f381. License file src/3rdparty/D3D12MemoryAllocator/LICENSE.txt SHA256 5478a2f36b736e13dd3250b9c71a4ab521bc327fb9d112a92c647bf3e69ddb68"
     },
     {
       "SPDXID": "SPDXRef-QtBase-vulkanmemoryallocator",
@@ -95,9 +106,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2017-2025 Advanced Micro Devices, Inc. All rights reserved.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/VulkanMemoryAllocator/qt_attribution.json SHA256 bdadb296dc4d3aadea5f9eb68f8f4abab2e6a9e135fec084d2914c030af5bab2"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/VulkanMemoryAllocator/qt_attribution.json SHA256 bdadb296dc4d3aadea5f9eb68f8f4abab2e6a9e135fec084d2914c030af5bab2. License file src/3rdparty/VulkanMemoryAllocator/LICENSE.txt SHA256 846d97c8b74ccaa92b9ad031140a04363b3b3985f318094552f297b8bda1c68e"
     },
     {
       "SPDXID": "SPDXRef-QtBase-android-native-style",
@@ -106,9 +118,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2005 The Android Open Source Project",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/android/qt_attribution.json SHA256 120710d661892ceb44a94556c56998795372334674c79710947282e8279ef415"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/android/qt_attribution.json SHA256 120710d661892ceb44a94556c56998795372334674c79710947282e8279ef415. License file src/3rdparty/android/LICENSE SHA256 4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
     },
     {
       "SPDXID": "SPDXRef-QtBase-blake2",
@@ -117,9 +130,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2012, Samuel Neves <sneves@dei.uc.pt>",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "CC0-1.0 OR Apache-2.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration CC0-1.0 OR Apache-2.0. src/3rdparty/blake2/qt_attribution.json SHA256 bab552307bdd03ed9a4cf7f8f1397c3d18d4dbee19ee576033284104785245be"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0 OR Apache-2.0. src/3rdparty/blake2/qt_attribution.json SHA256 bab552307bdd03ed9a4cf7f8f1397c3d18d4dbee19ee576033284104785245be. License file src/3rdparty/blake2/COPYING SHA256 4103f471877ed0bae500752c5fcd7ecca409d4a4a8dc2ad40437daba60f1a2bc"
     },
     {
       "SPDXID": "SPDXRef-QtBase-doubleconversion",
@@ -128,9 +142,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2006-2012, the V8 project authors",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/double-conversion/qt_attribution.json SHA256 4d9c7505a7c12e4e6b57bbee63af926c861abb5515cdf802b8f3491e321146fe"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/double-conversion/qt_attribution.json SHA256 4d9c7505a7c12e4e6b57bbee63af926c861abb5515cdf802b8f3491e321146fe. License file src/3rdparty/double-conversion/LICENSE SHA256 4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
     },
     {
       "SPDXID": "SPDXRef-QtBase-easing",
@@ -139,9 +154,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2001 Robert Penner",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/easing/qt_attribution.json SHA256 77d67a1db5882bb0b9a1278b014885bee45a4c059d1da9f835b6da5bc4b9c93d"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/easing/qt_attribution.json SHA256 77d67a1db5882bb0b9a1278b014885bee45a4c059d1da9f835b6da5bc4b9c93d. License file src/3rdparty/easing/LICENSE SHA256 92fac99458f1754b73edf50f9c9983e0efaa06ad96e2afd5e538c79f45b4b191"
     },
     {
       "SPDXID": "SPDXRef-QtBase-emoji-segmenter",
@@ -150,9 +166,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2019 Google LLC",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/emoji-segmenter/qt_attribution.json SHA256 9a980fc0f9e478d2a7e9a571d4cd234c259aaf8e2ea3fb60a0a7cf02cc3c3700"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/emoji-segmenter/qt_attribution.json SHA256 9a980fc0f9e478d2a7e9a571d4cd234c259aaf8e2ea3fb60a0a7cf02cc3c3700. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-forkfd",
@@ -161,9 +178,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2016 Intel Corporation\nCopyright (C) 2015 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/forkfd/qt_attribution.json SHA256 525fd890017a3966f542da42a9ff0ca2a0d71bc45f80a4871de3e0bd0f612612"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/forkfd/qt_attribution.json SHA256 525fd890017a3966f542da42a9ff0ca2a0d71bc45f80a4871de3e0bd0f612612. License file src/3rdparty/forkfd/LICENSE SHA256 d0d683ae18e78fbef90eb41168fb781920da2d12bf80704490f0882915c18ae0"
     },
     {
       "SPDXID": "SPDXRef-QtBase-freetype",
@@ -172,9 +190,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2007-2014 Adobe Systems Incorporated\nCopyright (c) 2004-2026 Albert Chin-A-Young\nCopyright (c) 2018-2026 Armin Hasitzka, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2000 Computing Research Labs, New Mexico State University\nCopyright (c) 1996-2026 David Turner, Robert Wilhelm, Dominik Röttsches, and Werner Lemberg\nCopyright (c) 2004-2026 David Turner, Robert Wilhelm, Werner Lemberg and George Williams\nCopyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, and Moazin Khatti\nCopyright (c) 2008-2026 David Turner, Robert Wilhelm, Werner Lemberg, and suzuki toshiya\nCopyright (c) 2003-2026 David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2005-2026 David Turner\nCopyright (c) 2007-2026 Derek Clegg and Michael Toftdal\nCopyright (c) 2007 Dmitry Timoshkov for Codeweavers\nCopyright (c) 2001-2015 Francesco Zappa Nardelli\nCopyright (c) 2005, 2007, 2008, 2013 George Williams\nCopyright (c) 2013-2026 Google, Inc. Google Author(s) Behdad Esfahbod and Stuart Gill\nCopyright (c) 2013-2022 Google, Inc.\nCopyright (c) 2003 Huw D M Davies for Codeweavers\nCopyright (c) 2010-2026 Joel Klinghed\nCopyright (c) 1996-2026 Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2003-2026 Masatake YAMATO and Redhat K.K.\nCopyright (c) 2004-2026 Masatake YAMATO, Redhat K.K, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2019-2026 Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2009-2026 Oran Agra and Mickey Gabel\nCopyright (c) 2007-2026 Rahul Bhalerao <rahul.bhalerao@redhat.com>\nCopyright (c) 2002-2026 Roberto Alameda\nCopyright (c) 2015-2026 Werner Lemberg\nCopyright (c) 2004-2026 suzuki toshiya, Masatake YAMATO, Red Hat K.K., David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2019 nyorain\nCopyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, George Williams, and Dominik Röttsches\nCopyright (C) 2009, 2023  Red Hat, Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "FTL OR GPL-2.0-only",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration FTL OR GPL-2.0-only. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb"
+      "licenseComments": "Review FTL attribution route. Exclude GPL-2.0-only option.",
+      "comment": "Source candidate only. Upstream declaration FTL OR GPL-2.0-only. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb. License file src/3rdparty/freetype/LICENSE.txt SHA256 bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1"
     },
     {
       "SPDXID": "SPDXRef-QtBase-freetype-zlib",
@@ -183,9 +202,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Zlib",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Zlib. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Zlib. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb. License file src/3rdparty/freetype/ZLIB-LICENSE.txt SHA256 2b1f5d615382a151af3eb71462ad17d89e2efee8fa7664058d35d3d9237ebb19"
     },
     {
       "SPDXID": "SPDXRef-QtBase-freetype-bdf",
@@ -194,9 +214,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2000 Computing Research Labs, New Mexico State University\nCopyright (c) 2001-2014 Francesco Zappa Nardelli",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb. License file src/3rdparty/freetype/BDF-LICENSE.txt SHA256 e4e792f29e66750f2e410fd7b50a567652c180f6ee15e1a4dfa0bb5cde524537"
     },
     {
       "SPDXID": "SPDXRef-QtBase-freetype-pcf",
@@ -205,9 +226,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2001, 2012 David Turner, Robert Wilhelm, and Werner Lemberg\nCopyright (c) 2000-2014 Francesco Zappa Nardelli\nCopyright (c) 1990, 1994, 1998 The Open Group",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT AND MIT-open-group",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT AND MIT-open-group. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT AND MIT-open-group. src/3rdparty/freetype/qt_attribution.json SHA256 d49145be8c43d24a944abfa21ca9d1cc22e1224c02c34e63faa19382d3289bfb. License file src/3rdparty/freetype/PCF-LICENSE.txt SHA256 6938597bfdeca0db191a8f9ede52eaf2482c2c71a0094c084747a1235f9958fe"
     },
     {
       "SPDXID": "SPDXRef-QtBase-android-gradle-wrapper",
@@ -216,9 +238,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2025 Gradle Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/gradle/qt_attribution.json SHA256 06ab470b6b136cbc3486068995ff3c6abf2b27a999031032121cd0f0602fc487"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/3rdparty/gradle/qt_attribution.json SHA256 06ab470b6b136cbc3486068995ff3c6abf2b27a999031032121cd0f0602fc487. License file src/3rdparty/gradle/LICENSE SHA256 cf234c4188d773406f640bf89be680d9288f40ff96901c70d643fcea96ad46df"
     },
     {
       "SPDXID": "SPDXRef-QtBase-harfbuzz-ng",
@@ -227,9 +250,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2010-2022  Google, Inc.\nCopyright © 2015-2020  Ebrahim Byagowi\nCopyright © 2019,2020  Facebook, Inc.\nCopyright © 2012,2015  Mozilla Foundation\nCopyright © 2011  Codethink Limited\nCopyright © 2008,2010  Nokia Corporation and/or its subsidiary(-ies)\nCopyright © 2009  Keith Stribley\nCopyright © 2011  Martin Hosken and SIL International\nCopyright © 2007  Chris Wilson\nCopyright © 2005,2006,2020,2021,2022,2023  Behdad Esfahbod\nCopyright © 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.\nCopyright © 1998-2005  David Turner and Werner Lemberg\nCopyright © 2016  Igalia S.L.\nCopyright © 2022  Matthias Clasen\nCopyright © 2018,2021  Khaled Hosny\nCopyright © 2018,2019,2020  Adobe, Inc\nCopyright © 2013-2015  Alexei Podtelezhnikov",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/harfbuzz-ng/qt_attribution.json SHA256 6143799e605de0c4ca9be04c305522376c613430ae967da10e07925af874d7bc"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/harfbuzz-ng/qt_attribution.json SHA256 6143799e605de0c4ca9be04c305522376c613430ae967da10e07925af874d7bc. License file src/3rdparty/harfbuzz-ng/COPYING SHA256 ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
     },
     {
       "SPDXID": "SPDXRef-QtBase-icc-srgb-color-profile",
@@ -240,7 +264,8 @@
       "copyrightText": "Copyright International Color Consortium, 2015",
       "licenseDeclared": "NOASSERTION",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration LicenseRef-ICC-License. src/3rdparty/icc/qt_attribution.json SHA256 509da9bd2b3f769c730aa4627b1080d65f39b0ecd4130111c9e1122e13cd35b5"
+      "licenseComments": "Keep the sRGB profile unchanged or remove original identification on modification.",
+      "comment": "Source candidate only. Upstream declaration LicenseRef-ICC-License. src/3rdparty/icc/qt_attribution.json SHA256 509da9bd2b3f769c730aa4627b1080d65f39b0ecd4130111c9e1122e13cd35b5. License file src/3rdparty/icc/LICENSE.txt SHA256 9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
     },
     {
       "SPDXID": "SPDXRef-QtBase-libjpeg",
@@ -248,10 +273,11 @@
       "versionInfo": "3.2.2",
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
-      "copyrightText": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "Copyright (C) 2009-2026 D. R. Commander\nCopyright (C) 1991-1998 Thomas G. Lane\nCopyright (C) 2009 Pierre Ossman for Cendio AB\nCopyright (C) 1999-2006 MIYASAKA Masaru\nCopyright (C) 1999 Ken Murchison\nCopyright (C) 2015-2016, 2018, 2022 Matthieu Darbois\nCopyright (C) 2018 Matthias Räncker\nCopyright (C) 2019-2020 Arm Limited\nCopyright (C) 2022 Felix Hanau\nCopyright (C) 1997-1998 Thomas G. Lane, Todd Newman\nCopyright (C) 2021 Alex Richardson\nCopyright (C) 2015, 2020 Google, Inc.\nCopyright (C) 2013 Linaro Limited\nCopyright (C) 2014 Olle Liljenzin\nCopyright (C) 1991-2020 Thomas G. Lane, Guido Vollbeding",
+      "licenseDeclared": "IJG AND BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration IJG AND BSD-3-Clause. src/3rdparty/libjpeg/qt_attribution.json SHA256 1c5294f7094a46afbd99f01541430e922b5fa413a2fc78e034bb0d3a1bd25a3e"
+      "licenseComments": "Preserve both notices, IJG acknowledgment and modification records.",
+      "comment": "Source candidate only. Upstream declaration IJG AND BSD-3-Clause. src/3rdparty/libjpeg/qt_attribution.json SHA256 1c5294f7094a46afbd99f01541430e922b5fa413a2fc78e034bb0d3a1bd25a3e. License file src/3rdparty/libjpeg/LICENSE SHA256 ba6bceebcba0fdd35488477c2cca8c4632ce82c74dbfbc87d886ce6fc4433579. License file src/3rdparty/libjpeg/ijg-license.txt SHA256 1cb448f5e2e6d3aca60943f4eee1a04675628dc0266a074a42bc1560ebc28d61"
     },
     {
       "SPDXID": "SPDXRef-QtBase-libpng",
@@ -260,9 +286,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 1995-2026 The PNG Reference Library Authors\nCopyright (c) 2000-2026 Cosmin Truta\nCopyright (c) 1998-2018 Glenn Randers-Pehrson\nCopyright (c) 1996-1997 Andreas Dilger\nCopyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.\nCopyright (c) 2000-2017 Simon-Pierre Cadieux\nCopyright (c) 2000-2017 Eric S. Raymond\nCopyright (c) 2000-2017 Mans Rullgard\nCopyright (c) 2000-2017 Gilles Vollant\nCopyright (c) 2000-2017 James Yu\nCopyright (c) 2000-2017 Mandar Sahastrabuddhe\nCopyright (c) 1998-2000 Tom Lane\nCopyright (c) 1998-2000 Willem van Schaik\nCopyright (c) 1996-1997 John Bowler\nCopyright (c) 1996-1997 Kevin Bracey\nCopyright (c) 1996-1997 Sam Bushell\nCopyright (c) 1996-1997 Magnus Holmgren\nCopyright (c) 1996-1997 Greg Roelofs\nCopyright (c) 1996-1997 Tom Tanner\nCopyright (c) 1995-1996 Dave Martindale\nCopyright (c) 1995-1996 Paul Schmidt\nCopyright (c) 1995-1996 Tim Wegner",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Libpng AND libpng-2.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Libpng AND libpng-2.0. src/3rdparty/libpng/qt_attribution.json SHA256 d7a1209c297b35d694bf2094dc79fd9f708e2ba741caf8efe8d1bccfc47d513e"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Libpng AND libpng-2.0. src/3rdparty/libpng/qt_attribution.json SHA256 d7a1209c297b35d694bf2094dc79fd9f708e2ba741caf8efe8d1bccfc47d513e. License file src/3rdparty/libpng/LICENSE SHA256 bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526"
     },
     {
       "SPDXID": "SPDXRef-QtBase-psl-data",
@@ -271,9 +298,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "The list was originally provided by Jo Hermans <jo.hermans@gmail.com>.\nIt is now maintained on github (https://github.com/publicsuffix/list).",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MPL-2.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MPL-2.0. src/3rdparty/libpsl/qt_attribution.json SHA256 ae227b5f2cf40511fe1a84d4c752f4005917b7eeb44e7c4495b1403c27cc3647"
+      "licenseComments": "Check secondary license eligibility and file-level obligations.",
+      "comment": "Source candidate only. Upstream declaration MPL-2.0. src/3rdparty/libpsl/qt_attribution.json SHA256 ae227b5f2cf40511fe1a84d4c752f4005917b7eeb44e7c4495b1403c27cc3647. License file src/3rdparty/libpsl/PSL-LICENSE.txt SHA256 3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
     },
     {
       "SPDXID": "SPDXRef-QtBase-libpsl",
@@ -282,9 +310,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2014-2016 The Chromium Authors. All rights reserved.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/libpsl/qt_attribution.json SHA256 ae227b5f2cf40511fe1a84d4c752f4005917b7eeb44e7c4495b1403c27cc3647"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/libpsl/qt_attribution.json SHA256 ae227b5f2cf40511fe1a84d4c752f4005917b7eeb44e7c4495b1403c27cc3647. License file src/3rdparty/libpsl/src/LICENSE.chromium SHA256 1d7f52747a9169751cdf2641a8299c0098e9ecdf9429296ffd55bdb14c9ed5b3"
     },
     {
       "SPDXID": "SPDXRef-QtBase-md4",
@@ -293,9 +322,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Written by Alexander Peslyak - better known as Solar Designer <solar@openwall.com> - in 2001, and placed in the public domain. There's absolutely no warranty.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "CC0-1.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/md4/qt_attribution.json SHA256 34bda63a2fcc23c83f2e5364ccd394553b4baa505b1f79ded9cc2161c56a9b4c"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/md4/qt_attribution.json SHA256 34bda63a2fcc23c83f2e5364ccd394553b4baa505b1f79ded9cc2161c56a9b4c. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-md4c",
@@ -304,9 +334,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2016-2026 Martin Mitáš",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/md4c/qt_attribution.json SHA256 f5e9ca33ff2ca3e1bd7e8540255e1209f82b993bc7a3a57c1b2c8c5231e44d32"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/md4c/qt_attribution.json SHA256 f5e9ca33ff2ca3e1bd7e8540255e1209f82b993bc7a3a57c1b2c8c5231e44d32. License file src/3rdparty/md4c/LICENSE.md SHA256 e547c9a66c120b19f9838a1f7c2f51137f5c71ba27b70c3611b673f2cdb4e02e"
     },
     {
       "SPDXID": "SPDXRef-QtBase-md5",
@@ -315,9 +346,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Written by Colin Plumb in 1993, no copyright is claimed. Ian Jackson <ian@chiark.greenend.org.uk>.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "CC0-1.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/md5/qt_attribution.json SHA256 20b0f1b17ccd1bd5e8d763b1cdca4b095b8f0c037644b5ee18154536b7d8425e"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/md5/qt_attribution.json SHA256 20b0f1b17ccd1bd5e8d763b1cdca4b095b8f0c037644b5ee18154536b7d8425e. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-pcre2",
@@ -328,7 +360,8 @@
       "copyrightText": "Copyright (c) 1997-2007 University of Cambridge\nCopyright (c) 2007-2024 Philip Hazel\nCopyright (c) 2010-2024 Zoltan Herczeg",
       "licenseDeclared": "NOASSERTION",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception. src/3rdparty/pcre2/qt_attribution.json SHA256 66c994cd9349af2cd329abed1b02793145b157dd9a24e3264f0f1247aee4122a"
+      "licenseComments": "Preserve full PCRE2 notices. Do not assume the binary exception applies.",
+      "comment": "Source candidate only. Upstream declaration LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception. src/3rdparty/pcre2/qt_attribution.json SHA256 66c994cd9349af2cd329abed1b02793145b157dd9a24e3264f0f1247aee4122a. License file src/3rdparty/pcre2/LICENCE.md SHA256 197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811"
     },
     {
       "SPDXID": "SPDXRef-QtBase-pcre2-sljit",
@@ -337,9 +370,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright Zoltan Herczeg",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-2-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-2-Clause. src/3rdparty/pcre2/qt_attribution.json SHA256 66c994cd9349af2cd329abed1b02793145b157dd9a24e3264f0f1247aee4122a"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-2-Clause. src/3rdparty/pcre2/qt_attribution.json SHA256 66c994cd9349af2cd329abed1b02793145b157dd9a24e3264f0f1247aee4122a. License file src/3rdparty/pcre2/LICENSE-SLJIT SHA256 5f216505c0f6ea3273caec89e766eef93cdeb7bbb0c429f9360116d7c938feeb"
     },
     {
       "SPDXID": "SPDXRef-QtBase-pixman",
@@ -348,9 +382,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2009 Nokia Corporation",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/pixman/qt_attribution.json SHA256 f1dc159b63bf84a4c9c367e8ff79aa748b63f5fc622d5080c0a7ddd98ddc7ac7"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/pixman/qt_attribution.json SHA256 f1dc159b63bf84a4c9c367e8ff79aa748b63f5fc622d5080c0a7ddd98ddc7ac7. License file src/3rdparty/pixman/LICENSE SHA256 942c4f2a80394d3f53599b8382e9f27349b95c45d92b69b84f26d404f4dd74a5"
     },
     {
       "SPDXID": "SPDXRef-QtBase-rfc6234",
@@ -359,9 +394,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2011 IETF Trust and the persons identified as authors of the code.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/rfc6234/qt_attribution.json SHA256 fa24413bdc5015fc7fc84297fa17d4c8a598f8f7c76b9495a6e6b26a77b4a324"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/3rdparty/rfc6234/qt_attribution.json SHA256 fa24413bdc5015fc7fc84297fa17d4c8a598f8f7c76b9495a6e6b26a77b4a324. License file src/3rdparty/rfc6234/LICENSE SHA256 7ccebd514aaabc86192f957d773cebf06577c12fe9f25ecd419c6cac5da7a14c"
     },
     {
       "SPDXID": "SPDXRef-QtBase-sha1",
@@ -372,7 +408,8 @@
       "copyrightText": "Copyright (C) Dominik Reichl <dominik.reichl@t-online.de>\nCopyright (C) 2016 The Qt Company Ltd",
       "licenseDeclared": "NOASSERTION",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration LicenseRef-SHA1-Public-Domain. src/3rdparty/sha1/qt_attribution.json SHA256 53cab2c771f7f7ffbf6a58ff759e5846b746e91d98dfe467d5145edf8cd7d306"
+      "licenseComments": "Public domain claimed in metadata. Verify against source.",
+      "comment": "Source candidate only. Upstream declaration LicenseRef-SHA1-Public-Domain. src/3rdparty/sha1/qt_attribution.json SHA256 53cab2c771f7f7ffbf6a58ff759e5846b746e91d98dfe467d5145edf8cd7d306. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-sha3-endian",
@@ -381,9 +418,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 1998-2013, Brian Gladman, Worcester, UK. All rights reserved.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-2-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-2-Clause. src/3rdparty/sha3/qt_attribution.json SHA256 d904a6c21c150d9cac693c0806a469480306cb4e5879cc13c994fbadba71a56e"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-2-Clause. src/3rdparty/sha3/qt_attribution.json SHA256 d904a6c21c150d9cac693c0806a469480306cb4e5879cc13c994fbadba71a56e. License file src/3rdparty/sha3/BRG_ENDIAN_LICENSE SHA256 2fed6f252ca4a7e813811de3cd3cd08183edd4138bdee909410ef6eee394e82c"
     },
     {
       "SPDXID": "SPDXRef-QtBase-sha3-keccak",
@@ -392,9 +430,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Guido Bertoni, Joan Daemen, Michaël Peeters and Gilles Van Assche.\nTo the extent possible under law, the implementers have waived all copyright\nand related or neighboring rights to the source code in this file.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "CC0-1.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/sha3/qt_attribution.json SHA256 d904a6c21c150d9cac693c0806a469480306cb4e5879cc13c994fbadba71a56e"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/sha3/qt_attribution.json SHA256 d904a6c21c150d9cac693c0806a469480306cb4e5879cc13c994fbadba71a56e. License file src/3rdparty/sha3/CC0_LICENSE SHA256 1f2786e2c5befeb4dcba6638db6528bf96ef5d2cf24bc85ab5a81ef00abef59d"
     },
     {
       "SPDXID": "SPDXRef-QtBase-siphash",
@@ -403,9 +442,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2012-2014 Jean-Philippe Aumasson\nCopyright (C) 2012-2014 Daniel J. Bernstein <djb@cr.yp.to>\nCopyright (C) 2016 Intel Corporation",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "CC0-1.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/siphash/qt_attribution.json SHA256 8614947dfc0ca1d21aad2f88b4400598262ab8c08aa87c4f7acc0c2de6e5619e"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/3rdparty/siphash/qt_attribution.json SHA256 8614947dfc0ca1d21aad2f88b4400598262ab8c08aa87c4f7acc0c2de6e5619e. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-sqlite",
@@ -414,9 +454,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "The authors disclaim copyright to the source code. However, a license can be obtained if needed.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "blessing",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration blessing. src/3rdparty/sqlite/qt_attribution.json SHA256 d6c587c74764e15dde1dfcb2a358bd2053de2fcc43e3c67ab845adeffc8cf405"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration blessing. src/3rdparty/sqlite/qt_attribution.json SHA256 d6c587c74764e15dde1dfcb2a358bd2053de2fcc43e3c67ab845adeffc8cf405. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-tinycbor",
@@ -425,9 +466,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2015-2026 Intel Corporation",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/tinycbor/qt_attribution.json SHA256 478f9baa379a9294439750f1e30b0f242a3e21b3a22b7794dc64b7f02d8ffd5f"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/tinycbor/qt_attribution.json SHA256 478f9baa379a9294439750f1e30b0f242a3e21b3a22b7794dc64b7f02d8ffd5f. License file src/3rdparty/tinycbor/LICENSE SHA256 3c6ba0b5bfa7830505301ffb336a17b0748e0d61c4d34216e9dc98f10e40395e"
     },
     {
       "SPDXID": "SPDXRef-QtBase-dejayvu",
@@ -436,9 +478,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2003 by Bitstream, Inc\nCopyright (c) 2006 by Tavmjong Bah\n(c) American Mathematical Society",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Bitstream-Vera",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Bitstream-Vera. src/3rdparty/wasm/qt_attribution.json SHA256 2019d37665bfb2ce7d4931d0bdf7427ea178919399cf37c0fef14a229144936b"
+      "licenseComments": "WebAssembly font. Check font bundling, naming and modification conditions.",
+      "comment": "Source candidate only. Upstream declaration Bitstream-Vera. src/3rdparty/wasm/qt_attribution.json SHA256 2019d37665bfb2ce7d4931d0bdf7427ea178919399cf37c0fef14a229144936b. License file src/3rdparty/wasm/DEJAVU-LICENSE SHA256 7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
     },
     {
       "SPDXID": "SPDXRef-QtBase-appmenu",
@@ -447,9 +490,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2017 David Edmundson",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration LGPL-2.1-or-later. src/3rdparty/wayland/protocols/appmenu/qt_attribution.json SHA256 b7200f7fdfd2223aaecbd9b2ec8e4145eebe4f0b376ffbcb3859154661fb1095"
+      "licenseComments": "Review LGPL source and relinking obligations or GPL conversion.",
+      "comment": "Source candidate only. Upstream declaration LGPL-2.1-or-later. src/3rdparty/wayland/protocols/appmenu/qt_attribution.json SHA256 b7200f7fdfd2223aaecbd9b2ec8e4145eebe4f0b376ffbcb3859154661fb1095. License file src/3rdparty/wayland/protocols/appmenu/LGPL-2.1-or-later.txt SHA256 1ccf09bf2f598308df4bed9cd8e9657dc5cd0973d2800318f2e241486e2edf3f"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-color-management-protocol",
@@ -458,9 +502,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2019 Sebastian Wick\nCopyright 2019 Erwin Burema\nCopyright 2020 AMD\nCopyright 2020-2024 Collabora, Ltd.\nCopyright 2024 Xaver Hugl\nCopyright 2022-2025 Red Hat, Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/color-management/qt_attribution.json SHA256 6081490578a0a5ff17e450a3f9a05a36a3433de0832f1b2b497ca3c8ec1f9ba9"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/color-management/qt_attribution.json SHA256 6081490578a0a5ff17e450a3f9a05a36a3433de0832f1b2b497ca3c8ec1f9ba9. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-cutout-protocol",
@@ -469,9 +514,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2026 Phosh.mobi e.V.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/cutouts/qt_attribution.json SHA256 9c8f3750d692f0a9009319e205dbb56d5a2c2c5fd95809734e6b083134555fb9"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/cutouts/qt_attribution.json SHA256 9c8f3750d692f0a9009319e205dbb56d5a2c2c5fd95809734e6b083134555fb9. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-fractional-scale-v1",
@@ -480,9 +526,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2022 Kenny Levinsen",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/fractional-scale/qt_attribution.json SHA256 bf87b7dc5bf42e91c9d98ad2a109d197141aaebffe563ab247dd771e0b9b07c8"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/fractional-scale/qt_attribution.json SHA256 bf87b7dc5bf42e91c9d98ad2a109d197141aaebffe563ab247dd771e0b9b07c8. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-fullscreen-protocol",
@@ -491,9 +538,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2016 Yong Bakos\nCopyright © 2015 Jason Ekstrand\nCopyright © 2015 Jonas Ådahl",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/fullscreen-shell/qt_attribution.json SHA256 24ebba6014034dcf2c9a23a5b1085dc9708eaa81c021dfe51ba3f6b51ba788a7"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/fullscreen-shell/qt_attribution.json SHA256 24ebba6014034dcf2c9a23a5b1085dc9708eaa81c021dfe51ba3f6b51ba788a7. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-linux-dmabuf-v1",
@@ -502,9 +550,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2014, 2015 Collabora, Ltd.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json SHA256 6dd0dbdb4e0fba8ac2a17700e462f1f2df53e4fe14a5ac6168ca4bc2c594cea5"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json SHA256 6dd0dbdb4e0fba8ac2a17700e462f1f2df53e4fe14a5ac6168ca4bc2c594cea5. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-linux-dmabuf-unstable-v1",
@@ -513,9 +562,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2014, 2015 Collabora, Ltd.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json SHA256 6dd0dbdb4e0fba8ac2a17700e462f1f2df53e4fe14a5ac6168ca4bc2c594cea5"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json SHA256 6dd0dbdb4e0fba8ac2a17700e462f1f2df53e4fe14a5ac6168ca4bc2c594cea5. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-pointer-gestures-protocol",
@@ -524,9 +574,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2015, 2016 Red Hat",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/pointer-gestures/qt_attribution.json SHA256 3c85ce329ccb30c469aa3f3c71596eb915c9cccd645ac1192d94a8fe548556b7"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/pointer-gestures/qt_attribution.json SHA256 3c85ce329ccb30c469aa3f3c71596eb915c9cccd645ac1192d94a8fe548556b7. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-pointer-warp-protocol",
@@ -535,9 +586,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2024 Neal Gompa\nCopyright © 2024 Xaver Hugl\nCopyright © 2024 Matthias Klumpp\nCopyright © 2024 Vlad Zahorodnii",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/pointer-warp/qt_attribution.json SHA256 3eb309adae44fe120dab08dca8c4df57a34ac347ecf1764cafdd7542cd0a0a11"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/pointer-warp/qt_attribution.json SHA256 3eb309adae44fe120dab08dca8c4df57a34ac347ecf1764cafdd7542cd0a0a11. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-presentation-time.xml",
@@ -546,9 +598,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2013, 2014 Collabora, Ltd.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/presentation-time/qt_attribution.json SHA256 c3af7f51726c7584d5e8ad74a29813d66cac6a215a9675da7cfc9a42f15c2d0a"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/presentation-time/qt_attribution.json SHA256 c3af7f51726c7584d5e8ad74a29813d66cac6a215a9675da7cfc9a42f15c2d0a. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-scaler-protocol",
@@ -557,9 +610,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2013-2014 Collabora, Ltd.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/scaler/qt_attribution.json SHA256 8b7751412fc26d70f641d6bad9c6aadd406317cbf17359ffcc58651f58aa2fca"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/scaler/qt_attribution.json SHA256 8b7751412fc26d70f641d6bad9c6aadd406317cbf17359ffcc58651f58aa2fca. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-session-management-protocol",
@@ -568,9 +622,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2018 Mike Blumenkrantz\nCopyright 2018 Samsung Electronics Co., Ltd\nCopyright 2018 Red Hat Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/session-management/qt_attribution.json SHA256 23b07636c4bbaae01b94b11041d8664e8b7e21038a6a4860af0abed2ff2a4d8a"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/session-management/qt_attribution.json SHA256 23b07636c4bbaae01b94b11041d8664e8b7e21038a6a4860af0abed2ff2a4d8a. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-tablet-protocol",
@@ -579,9 +634,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2014 © Stephen \"Lyude\" Chandler Paul\nCopyright 2015-2016 © Red Hat, Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/tablet/qt_attribution.json SHA256 a46626dbac8fc1f57d5b34eb077425fc402fc0767b75ec06578e1465502883b5"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/tablet/qt_attribution.json SHA256 a46626dbac8fc1f57d5b34eb077425fc402fc0767b75ec06578e1465502883b5. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-text-input-unstable-v1",
@@ -590,9 +646,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2012, 2013 Intel Corporation",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/text-input/v1/qt_attribution.json SHA256 882ac88020f0ecaea6d991f7e8d292542c9422592ede0396c4d217f040ef6a54"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/text-input/v1/qt_attribution.json SHA256 882ac88020f0ecaea6d991f7e8d292542c9422592ede0396c4d217f040ef6a54. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-text-input-unstable-v2",
@@ -601,9 +658,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2012, 2013 Intel Corporation\nCopyright © 2015, 2016 Jan Arne Petersen",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "HPND",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration HPND. src/3rdparty/wayland/protocols/text-input/v2/qt_attribution.json SHA256 197d9edcc6fb17d7bc2b230f7061ce0d2ef90fa4291c86e87ae2817e8f2809fe"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration HPND. src/3rdparty/wayland/protocols/text-input/v2/qt_attribution.json SHA256 197d9edcc6fb17d7bc2b230f7061ce0d2ef90fa4291c86e87ae2817e8f2809fe. License file src/3rdparty/wayland/protocols/text-input/v2/HPND_LICENSE.txt SHA256 8172d52f3b7bba7d10af2f9134c63d0f699ba6b20a47e35f5ac45654c500bfd7"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-text-input-unstable-v3",
@@ -612,9 +670,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2012, 2013 Intel Corporation\nCopyright © 2015, 2016 Jan Arne Petersen\nCopyright © 2017, 2018 Red Hat, Inc.\nCopyright © 2018       Purism SPC",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/text-input/v3/qt_attribution.json SHA256 476225d10cb5789d993c38335c6cc442fdc19a8d91f1ceb7a3ddb50414a8e68a"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/text-input/v3/qt_attribution.json SHA256 476225d10cb5789d993c38335c6cc442fdc19a8d91f1ceb7a3ddb50414a8e68a. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-viewporter-protocol",
@@ -623,9 +682,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2013-2016 Collabora, Ltd.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/viewporter/qt_attribution.json SHA256 95139e441967bc289d174078f1ca0485363e8405bd8d06eb9946356c09c0a5e4"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/viewporter/qt_attribution.json SHA256 95139e441967bc289d174078f1ca0485363e8405bd8d06eb9946356c09c0a5e4. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-protocol",
@@ -634,9 +694,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2008-2011 Kristian Høgsberg\nCopyright © 2010-2011 Intel Corporation\nCopyright © 2012-2013 Collabora, Ltd.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wayland/qt_attribution.json SHA256 d2b263d97853d72128987f55fb912fc197f488de003a8e4bbc53cae2549d0e6e"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wayland/qt_attribution.json SHA256 d2b263d97853d72128987f55fb912fc197f488de003a8e4bbc53cae2549d0e6e. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-eglstream-controller",
@@ -645,9 +706,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2017, NVIDIA CORPORATION. All rights reserved.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wl-eglstream/qt_attribution.json SHA256 2432510e17446887decd1fc58770aeeef060aff5331a8bfec7fb668555f3b347"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wl-eglstream/qt_attribution.json SHA256 2432510e17446887decd1fc58770aeeef060aff5331a8bfec7fb668555f3b347. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wlr-data-control-unstable-v1-protocol",
@@ -656,9 +718,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2018 Simon Ser\nCopyright © 2019 Ivan Molodetskikht",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wlr-data-control/qt_attribution.json SHA256 433a74149249d01d946d86aa0d88d30bc755523f1a978f640f6142e9c8fa1035"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wlr-data-control/qt_attribution.json SHA256 433a74149249d01d946d86aa0d88d30bc755523f1a978f640f6142e9c8fa1035. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-primary-selection-protocol",
@@ -667,9 +730,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2015, 2016 Red Hat",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wp-primary-selection/qt_attribution.json SHA256 14586c06e09439e9c2b7719766f68e219d0ff0231811e13e44f4587dabf52707"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/wp-primary-selection/qt_attribution.json SHA256 14586c06e09439e9c2b7719766f68e219d0ff0231811e13e44f4587dabf52707. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-xdg-activation",
@@ -678,9 +742,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2020 Aleix Pol Gonzalez &lt;aleixpol@kde.org&gt;\nCopyright © 2020 Carlos Garnacho &lt;carlosg@gnome.org&gt;",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-activation/qt_attribution.json SHA256 8f13cfd4c78a2f116d3e674c329d3d211b647d80190e7a95493528cd6dedbd89"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-activation/qt_attribution.json SHA256 8f13cfd4c78a2f116d3e674c329d3d211b647d80190e7a95493528cd6dedbd89. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-xdg-decoration-protocol",
@@ -689,9 +754,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2018 Simon Ser",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-decoration/qt_attribution.json SHA256 b8d9102ff3c7eccd840f7d5332d072e41e95eb055a8a9f2e3719a83005879c86"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-decoration/qt_attribution.json SHA256 b8d9102ff3c7eccd840f7d5332d072e41e95eb055a8a9f2e3719a83005879c86. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-xdg-dialog-v1",
@@ -700,9 +766,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2023 Carlos Garnacho",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-dialog/qt_attribution.json SHA256 c7918fb63ad5be29e9a95db3464a7832224c7d904d21617ccfc689e6b0ab04c0"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-dialog/qt_attribution.json SHA256 c7918fb63ad5be29e9a95db3464a7832224c7d904d21617ccfc689e6b0ab04c0. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-xdg-foreign-unstable-v2",
@@ -711,9 +778,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2015-2016 Red Hat Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-foreign/qt_attribution.json SHA256 0ed6fbddba411b647bbe895b6e7a842c2a884905206888c0b4df6b6cd3bb9f79"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-foreign/qt_attribution.json SHA256 0ed6fbddba411b647bbe895b6e7a842c2a884905206888c0b4df6b6cd3bb9f79. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-xdg-output-protocol",
@@ -722,9 +790,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2017 Red Hat Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-output/qt_attribution.json SHA256 c5e4f132de8d08a75af02682bba3a9349a00f49b773e23ef5543648209b76658"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-output/qt_attribution.json SHA256 c5e4f132de8d08a75af02682bba3a9349a00f49b773e23ef5543648209b76658. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-xdg-shell-protocol",
@@ -733,9 +802,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2008-2013 Kristian Høgsberg\nCopyright © 2013      Rafael Antognolli\nCopyright © 2013      Jasper St. Pierre\nCopyright © 2010-2013 Intel Corporation\nCopyright © 2015-2017 Samsung Electronics Co., Ltd\nCopyright © 2015-2017 Red Hat Inc.\n",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-shell/qt_attribution.json SHA256 e1367b44fe28fce2eee7656cda75203f4102662bb6aa370b3c9f3eb5a2cc3f82"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-shell/qt_attribution.json SHA256 e1367b44fe28fce2eee7656cda75203f4102662bb6aa370b3c9f3eb5a2cc3f82. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-xdg-system-bell-protocol",
@@ -744,9 +814,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2016, 2023 Red Hat\n",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-system-bell/qt_attribution.json SHA256 43a10e6b73a26d9c75e99447f5e731d170047ed2e709878e61eb83f6453cb3da"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-system-bell/qt_attribution.json SHA256 43a10e6b73a26d9c75e99447f5e731d170047ed2e709878e61eb83f6453cb3da. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wayland-xdg-toplevel-icon-protocol",
@@ -755,9 +826,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2024 Matthias Klumpp 2024 David Edmundson",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-toplevel-icon/qt_attribution.json SHA256 2e022951f22a56051a099b9045f4fb0c569daa896a218d23f47b0dac3e905c04"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/wayland/protocols/xdg-toplevel-icon/qt_attribution.json SHA256 2e022951f22a56051a099b9045f4fb0c569daa896a218d23f47b0dac3e905c04. License file src/3rdparty/wayland/protocols/MIT_LICENSE.txt SHA256 a8341b9c90ef447a77f55d550e6691e370d3ac15d60edb584def356e348ab828"
     },
     {
       "SPDXID": "SPDXRef-QtBase-wintab",
@@ -768,7 +840,8 @@
       "copyrightText": "Copyright 1991-1998 by LCS/Telegraphics.",
       "licenseDeclared": "NOASSERTION",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration LicenseRef-Lcs-Telegraphics. src/3rdparty/wintab/qt_attribution.json SHA256 b879ea91b719531d45e1cfe33d2241d060a9260200bd91a09ada074b16063f9c"
+      "licenseComments": "Windows only. Exclude from macOS distribution.",
+      "comment": "Source candidate only. Upstream declaration LicenseRef-Lcs-Telegraphics. src/3rdparty/wintab/qt_attribution.json SHA256 b879ea91b719531d45e1cfe33d2241d060a9260200bd91a09ada074b16063f9c. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-xcb-xinput",
@@ -777,9 +850,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2001-2006 Bart Massey, Jamey Sharp, and Josh Triplett.\nCopyright (C) 2006 Peter Hutterer\nCopyright (C) 2013 Daniel Martin",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/xcb/qt_attribution.json SHA256 8bae8861957bc0168d586d24da6e8e93edceb11796811c5f614d211f4674d437"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/3rdparty/xcb/qt_attribution.json SHA256 8bae8861957bc0168d586d24da6e8e93edceb11796811c5f614d211f4674d437. License file src/3rdparty/xcb/LICENSE SHA256 82775191bc05f85b40404d77bb69b1edeaeb4033f48387e9e5eab4dd67f5d6f1"
     },
     {
       "SPDXID": "SPDXRef-QtBase-zlib",
@@ -788,9 +862,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "(C) 1995-2026 Jean-loup Gailly and Mark Adler",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Zlib",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Zlib. src/3rdparty/zlib/qt_attribution.json SHA256 b3e85ee159e0767e8b2307e54793bbb5958393f1a388fb4571349cc9f6a64d42"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Zlib. src/3rdparty/zlib/qt_attribution.json SHA256 b3e85ee159e0767e8b2307e54793bbb5958393f1a388fb4571349cc9f6a64d42. License file src/3rdparty/zlib/LICENSE SHA256 d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080"
     },
     {
       "SPDXID": "SPDXRef-QtBase-tlexpected",
@@ -799,9 +874,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "To the extent possible under law, Sy Brand has waived all copyright and related or neighboring rights to the expected library. This work is published from: United Kingdom.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "CC0-1.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/corelib/global/qt_attribution.json SHA256 64698063a65a1502b986bd61163b5eb9c6bde87f93feb28e4eab43ff07a4f10a"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration CC0-1.0. src/corelib/global/qt_attribution.json SHA256 64698063a65a1502b986bd61163b5eb9c6bde87f93feb28e4eab43ff07a4f10a. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-qeventdispatcher-cf",
@@ -810,9 +886,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2007-2008, Apple, Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/corelib/kernel/qt_attribution.json SHA256 27bb1f28d336f1f8f6d44689f28cb650f0844cc82672e36ae168d0716783fad5"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/corelib/kernel/qt_attribution.json SHA256 27bb1f28d336f1f8f6d44689f28cb650f0844cc82672e36ae168d0716783fad5. License file src/corelib/kernel/LICENSE.QEVENTDISPATCHER_CF.txt SHA256 e9e5b9f66d21c0e88a4179525ab39cd8d7eac9af78a8404f322c32b0874783d5"
     },
     {
       "SPDXID": "SPDXRef-QtBase-tika-mimetypes",
@@ -821,9 +898,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2026 The Apache Software Foundation",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/corelib/mimetypes/3rdparty/qt_attribution.json SHA256 ca4ab9dd55050b93885b2ac53c8e1d453f25e5ee31f611330bf44ad17ba87265"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0. src/corelib/mimetypes/3rdparty/qt_attribution.json SHA256 ca4ab9dd55050b93885b2ac53c8e1d453f25e5ee31f611330bf44ad17ba87265. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-unicode-character-database",
@@ -832,9 +910,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 1991-2025 Unicode, Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Unicode-3.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Unicode-3.0. src/corelib/text/qt_attribution.json SHA256 5b0c43c3c3f81ca9c566fc4934a71c312d967860a29da9034e737b53bfae5d74"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Unicode-3.0. src/corelib/text/qt_attribution.json SHA256 5b0c43c3c3f81ca9c566fc4934a71c312d967860a29da9034e737b53bfae5d74. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-unicode-cldr",
@@ -843,9 +922,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2004-2025 Unicode, Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Unicode-3.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Unicode-3.0. src/corelib/text/qt_attribution.json SHA256 5b0c43c3c3f81ca9c566fc4934a71c312d967860a29da9034e737b53bfae5d74"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Unicode-3.0. src/corelib/text/qt_attribution.json SHA256 5b0c43c3c3f81ca9c566fc4934a71c312d967860a29da9034e737b53bfae5d74. No separate license file specified"
     },
     {
       "SPDXID": "SPDXRef-QtBase-libdbus-1-headers",
@@ -854,9 +934,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2002, 2003 CodeFactory AB\nCopyright (C) 2004, 2005 Red Hat, Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "AFL-2.1 OR GPL-2.0-or-later",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration AFL-2.1 OR GPL-2.0-or-later. src/dbus/qt_attribution.json SHA256 346532e1fb3bf653bc949408834c305646fc93f96650a2af9b2171d141c107ee"
+      "licenseComments": "Use GPL version 3 via the or-later option.",
+      "comment": "Source candidate only. Upstream declaration AFL-2.1 OR GPL-2.0-or-later. src/dbus/qt_attribution.json SHA256 346532e1fb3bf653bc949408834c305646fc93f96650a2af9b2171d141c107ee. License file src/dbus/LICENSE.LIBDBUS-1.txt SHA256 ad90aa08bb1a9b7056aa51e2e215b36630855457cde5dffd36aa0faa7b169f24"
     },
     {
       "SPDXID": "SPDXRef-QtBase-opengl-headers",
@@ -865,9 +946,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2013-2014 The Khronos Group Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/gui/opengl/qt_attribution.json SHA256 d05626e02386f22186b385b3ce2cd5a6431b84e2fc552c68f7133e38da552fc1"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/gui/opengl/qt_attribution.json SHA256 d05626e02386f22186b385b3ce2cd5a6431b84e2fc552c68f7133e38da552fc1. License file src/gui/opengl/LICENSE.KHRONOS.txt SHA256 2e484f3c26ff5008c704a3ca9dd809d43f24a004a1abb6c202660fbff0d19715"
     },
     {
       "SPDXID": "SPDXRef-QtBase-opengl-es2-headers",
@@ -876,9 +958,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2013-2014 The Khronos Group Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/gui/opengl/qt_attribution.json SHA256 d05626e02386f22186b385b3ce2cd5a6431b84e2fc552c68f7133e38da552fc1"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/gui/opengl/qt_attribution.json SHA256 d05626e02386f22186b385b3ce2cd5a6431b84e2fc552c68f7133e38da552fc1. License file src/gui/opengl/LICENSE.KHRONOS.txt SHA256 2e484f3c26ff5008c704a3ca9dd809d43f24a004a1abb6c202660fbff0d19715"
     },
     {
       "SPDXID": "SPDXRef-QtBase-grayraster",
@@ -887,9 +970,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2000-2026 by David Turner, Robert Wilhelm, and Werner Lemberg.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "FTL OR GPL-2.0-only",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration FTL OR GPL-2.0-only. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567"
+      "licenseComments": "Review FTL attribution route. Exclude GPL-2.0-only option.",
+      "comment": "Source candidate only. Upstream declaration FTL OR GPL-2.0-only. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567. License file src/3rdparty/freetype/LICENSE.txt SHA256 bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1"
     },
     {
       "SPDXID": "SPDXRef-QtBase-smooth-scaling-algorithm",
@@ -898,9 +982,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2004, 2005 Daniel M. Duley.\n(C) Carsten Haitzler and various contributors.\n(C) Willem Monsuwe <willem@stack.nl>",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-2-Clause AND Imlib2",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-2-Clause AND Imlib2. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567"
+      "licenseComments": "Preserve both notices and document Imlib2 use.",
+      "comment": "Source candidate only. Upstream declaration BSD-2-Clause AND Imlib2. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567. License file src/gui/painting/LICENSE.QIMAGETRANSFORM.txt SHA256 46b3cbfa2f2946b93291506351e9be1dd0a28d2a53260f5aa488abd36fbeca9d"
     },
     {
       "SPDXID": "SPDXRef-QtBase-xserverhelper",
@@ -909,9 +994,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 1987, 1988 X Consortium\nCopyright 1987, 1988 by Digital Equipment Corporation, Maynard, Massachusetts.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "X11 AND HPND",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration X11 AND HPND. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration X11 AND HPND. src/gui/painting/qt_attribution.json SHA256 9c84da022cde490dbcb108c2515fb991869a6e44c6849afad129ca0a62d37567. License file src/gui/painting/LICENSE.XCONSORTIUM.txt SHA256 a216b01291eb38fc1af93cfccf1fc67b48d9923612e517c2a695e95b3f03c22c"
     },
     {
       "SPDXID": "SPDXRef-QtBase-rhi-miniengine-d3d12-mipmap",
@@ -920,9 +1006,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2015 Microsoft",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/gui/rhi/qt_attribution.json SHA256 59df3efb041ed346aa797602a76ef8d284e84c3cc6ace30967d6704fc65dbb47"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/gui/rhi/qt_attribution.json SHA256 59df3efb041ed346aa797602a76ef8d284e84c3cc6ace30967d6704fc65dbb47. License file src/gui/rhi/LICENSE.MiniEngine.txt SHA256 cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
     },
     {
       "SPDXID": "SPDXRef-QtBase-aglfn",
@@ -931,9 +1018,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2002, 2003, 2005, 2006, 2008, 2010, 2015 Adobe Systems",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/gui/text/qt_attribution.json SHA256 7960234e4078c69003e4d9de24c1bf36c9370cfae8a1797ceb1501c4eec81e5d"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/gui/text/qt_attribution.json SHA256 7960234e4078c69003e4d9de24c1bf36c9370cfae8a1797ceb1501c4eec81e5d. License file src/gui/text/LICENSE.AGLFN.txt SHA256 40818155548ff41c67d3a40edf355e9658992b292c227f4c1147425cedc746c6"
     },
     {
       "SPDXID": "SPDXRef-QtBase-xsvg",
@@ -942,9 +1030,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright 2002 USC/Information Sciences Institute",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "HPND-sell-variant",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration HPND-sell-variant. src/gui/util/qt_attribution.json SHA256 f22b3f1eea5eb1b4065168ee96e60a45bbdd370373b1a31a67a1d990d9cf29d1"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration HPND-sell-variant. src/gui/util/qt_attribution.json SHA256 f22b3f1eea5eb1b4065168ee96e60a45bbdd370373b1a31a67a1d990d9cf29d1. License file src/gui/util/LICENSE.XSVG.txt SHA256 3a946598a9f674d44df764279ca0b85b5d6faba08f3bc75d8e0fcf6cd729a9bd"
     },
     {
       "SPDXID": "SPDXRef-QtBase-vulkan-xml-spec",
@@ -953,9 +1042,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2015-2025 The Khronos Group Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0 OR MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration Apache-2.0 OR MIT. src/gui/vulkan/qt_attribution.json SHA256 b4beb6ac27b066a6a71408da116fea60131c06ac9799c9763fe9cef28a76e7b9"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration Apache-2.0 OR MIT. src/gui/vulkan/qt_attribution.json SHA256 b4beb6ac27b066a6a71408da116fea60131c06ac9799c9763fe9cef28a76e7b9. License file src/gui/vulkan/LICENSE.txt SHA256 5f618873b0cdd1e84c611c5529212c2524bfc887bdfd7d1f3b568bad3c649612"
     },
     {
       "SPDXID": "SPDXRef-QtBase-cocoa-platform-plugin",
@@ -964,9 +1054,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2007-2008, Apple, Inc.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/plugins/platforms/cocoa/qt_attribution.json SHA256 27a435bfea96ca950f4a5ad6a82be7fe2a62bb4db0d8851e7a84fc5dce0c3ff3"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/plugins/platforms/cocoa/qt_attribution.json SHA256 27a435bfea96ca950f4a5ad6a82be7fe2a62bb4db0d8851e7a84fc5dce0c3ff3. License file src/plugins/platforms/cocoa/LICENSE.COCOA.txt SHA256 e9e5b9f66d21c0e88a4179525ab39cd8d7eac9af78a8404f322c32b0874783d5"
     },
     {
       "SPDXID": "SPDXRef-QtBase-cmake-runcmake-test-modules",
@@ -975,9 +1066,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright © 2000-2024 Kitware, Inc. and Contributors",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/testinternal/3rdparty/cmake/qt_attribution.json SHA256 f194ea33cf9b0d44615a6fa9eb4d45e7796b50cb0a88cdadf5d9b15745bf52f0"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSD-3-Clause. src/testinternal/3rdparty/cmake/qt_attribution.json SHA256 f194ea33cf9b0d44615a6fa9eb4d45e7796b50cb0a88cdadf5d9b15745bf52f0. License file src/testinternal/3rdparty/cmake/Copyright.txt SHA256 0676e30827684487aa0ea8f72f01e9460a6320fa34a2888df0ad1dd3e8a06eb8"
     },
     {
       "SPDXID": "SPDXRef-QtBase-catch2",
@@ -986,9 +1078,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2022 Two Blue Cubes Ltd. All rights reserved.",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "BSL-1.0",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSL-1.0. src/testlib/3rdparty/catch2/qt_attribution.json SHA256 d8d231336b671a6a86f85c56356faead6820d4ffe14b851411aaae11d07ece13"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration BSL-1.0. src/testlib/3rdparty/catch2/qt_attribution.json SHA256 d8d231336b671a6a86f85c56356faead6820d4ffe14b851411aaae11d07ece13. License file src/testlib/3rdparty/catch2/LICENSE.txt SHA256 c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
     },
     {
       "SPDXID": "SPDXRef-QtBase-cycle",
@@ -997,9 +1090,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (c) 2003, 2007-14 Matteo Frigo\nCopyright (c) 2003, 2007-14 Massachusetts Institute of Technology",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "MIT",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration MIT. src/testlib/3rdparty/cycle/qt_attribution.json SHA256 5b4c5fc477cd61b935983b93ec6d09b39a8f5644ea4fe5ac787c84583f521c7c"
+      "licenseComments": "Permissive route. Preserve applicable notices and conditions.",
+      "comment": "Source candidate only. Upstream declaration MIT. src/testlib/3rdparty/cycle/qt_attribution.json SHA256 5b4c5fc477cd61b935983b93ec6d09b39a8f5644ea4fe5ac787c84583f521c7c. License file src/testlib/3rdparty/cycle/LICENSE.txt SHA256 cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
     },
     {
       "SPDXID": "SPDXRef-QtBase-linuxperf",
@@ -1008,9 +1102,10 @@
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "copyrightText": "Copyright (C) 2008-2009, Linutronix GmbH, Thomas Gleixner <tglx@kernel.org>\nCopyright (C) 2008-2011, Red Hat, Inc., Ingo Molnar\nCopyright (C) 2008-2011, Red Hat, Inc., Peter Zijlstra",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "GPL-2.0-only WITH Linux-syscall-note",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration GPL-2.0-only WITH Linux-syscall-note. src/testlib/3rdparty/linux/qt_attribution.json SHA256 a69f1c5519995cb3e77d34a864d9a383b68d0d3304883ee28c6b14a7c4efbe50"
+      "licenseComments": "Check exception scope and target platform.",
+      "comment": "Source candidate only. Upstream declaration GPL-2.0-only WITH Linux-syscall-note. src/testlib/3rdparty/linux/qt_attribution.json SHA256 a69f1c5519995cb3e77d34a864d9a383b68d0d3304883ee28c6b14a7c4efbe50. License file src/testlib/3rdparty/linux/LICENSE.txt SHA256 ed71cfca021790f74094e9810f42e31288e7f43cf00c8d9ac8d6f904124bd815"
     },
     {
       "SPDXID": "SPDXRef-QtBase-valgrind",
@@ -1021,7 +1116,8 @@
       "copyrightText": "Copyright (C) 2000-2017 Julian Seward\nCopyright (C) 2003-2017 Josef Weidendorfer.",
       "licenseDeclared": "NOASSERTION",
       "licenseConcluded": "NOASSERTION",
-      "comment": "Source candidate only. Upstream declaration BSD-4-Clause. src/testlib/3rdparty/valgrind/qt_attribution.json SHA256 202daf86588d8cded6c492d490cec190e5790796fff23ec5065b116b78e70fbc"
+      "licenseComments": "Qt Test headers. Metadata conflicts with bundled terms, which request optional acknowledgment. Exclude pending reconciliation.",
+      "comment": "Source candidate only. Upstream declaration BSD-4-Clause. src/testlib/3rdparty/valgrind/qt_attribution.json SHA256 202daf86588d8cded6c492d490cec190e5790796fff23ec5065b116b78e70fbc. License file src/testlib/3rdparty/valgrind/LICENSE.txt SHA256 ec72eebd6326165156787da828caaa18386489387aefaa073c9bd40b8b2a400e"
     }
   ],
   "relationships": [
@@ -1059,6 +1155,11 @@
       "spdxElementId": "SPDXRef-QtSvg",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-QtBase"
+    },
+    {
+      "spdxElementId": "SPDXRef-FTXUI",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-AHEasing"
     },
     {
       "spdxElementId": "SPDXRef-QtBase",

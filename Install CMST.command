@@ -26,12 +26,8 @@ case $shellName in
   fish|zsh|bash) ;;
   *) shellName=manual ;;
 esac
-largeAsset="$root/installer/sonic.txt"
+largeAsset="$root/installer/radio.txt"
 smallAsset="$root/installer/compact.txt"
-if [[ ! -f $largeAsset ]]; then
-  largeAsset="$root/installer/radio.txt"
-  smallAsset=$largeAsset
-fi
 [[ -x $app && -f $largeAsset && -f $smallAsset ]] || {
   print -u2 'Extract the whole package or build CMST first.'
   exit 1

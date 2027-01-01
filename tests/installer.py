@@ -30,8 +30,7 @@ for shell in ['/bin/zsh', '/bin/bash', shutil.which('fish')]:
                     return
             raise AssertionError((shell,message,output[-400:]))
         try:
-            art = '⢸⠋⣑⡦⣄' if (root/'installer/sonic.txt').exists() else 'C  M  S  T'
-            expect(b'', art if shell=='/bin/bash' else 'Install CMST')
+            expect(b'', 'P I P  /  01' if shell=='/bin/bash' else 'PIP / 01')
             expect(b'\r','Installed.')
             assert dest.read_bytes()==(root/'build/cmst').read_bytes()
             expect(b'2\r','Verified.')
