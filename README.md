@@ -1,5 +1,7 @@
 # CM Signal Transmitter
 
+Developed by [arvyzans](https://github.com/arvyzans)
+
 Computer Machine Open Source · **v0.1.0-alpha.1** · macOS ARM64 · GPL-3.0-only
 
 **Ready for public release as a source-only alpha.** See [release scope](RELEASE.md#release-scope) for what to publish.

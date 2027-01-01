@@ -542,7 +542,7 @@ public:
         menuItem(traffic,"Last saved timeline",[this]{trafficArchive();});
         menuItem(traffic,"Clear saved rates…",[this]{idle();if(confirm("Delete all recorded traffic intervals?")){Store().sql("DELETE FROM traffic_samples");reset("Traffic cleared",TrafficView);}});
         auto help=menuBar()->addMenu("Help");
-        menuItem(help,"About CMST",[this]{report("About CMST","Copyright (C) 2027 Computer Machine Open Source and CMST contributors.\nGNU GPL version 3 only. Redistribution permitted under LICENSE. No warranty.\n\nLocal measurements only. CSI, WAN and router client lists unavailable.\nSignal disturbances have unknown causes. Freeze holds the display while sampling continues.");});
+        menuItem(help,"About CMST",[this]{report("About CMST","Developed by arvyzans\nCopyright (C) 2027 Computer Machine Open Source and CMST contributors.\nGNU GPL version 3 only. Redistribution permitted under LICENSE. No warranty.\n\nLocal measurements only. CSI, WAN and router client lists unavailable.\nSignal disturbances have unknown causes. Freeze holds the display while sampling continues.");});
         connect(mode,&QComboBox::currentIndexChanged,this,[this](int i){plot->mode=i;freeze(-1);});
         connect(timeline,&QSlider::valueChanged,this,[this](int i){freeze(i);});
         plot->seek=[this](int i){freeze(i);};

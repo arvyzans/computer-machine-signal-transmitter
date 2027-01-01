@@ -1,5 +1,7 @@
 # CM Signal Transmitter v0.1.0-alpha.1
 
+Developed by [arvyzans](https://github.com/arvyzans)
+
 **Experimental macOS ARM64 source preview.** Start with simulation. This release provides source, build instructions and tests. It includes no precompiled executable, signed app, dependency checkout or installation package.
 
 ## Release scope
