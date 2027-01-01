@@ -1,11 +1,13 @@
 # CMST Git workflow
 
-Automatically create a local Git commit for each completed Codex update unless the user requests otherwise.
+For every completed CMST update, automatically commit locally and publish the verified changes to `arvyzans/computer-machine-signal-transmitter` on GitHub unless the user requests otherwise. The owner has authorized this ongoing workflow.
 
 - Confirm the repository root is this CMST directory. Check the working tree before editing and preserve unrelated changes, including staged work.
 - Run relevant checks and review the diff. Commit only the update's changes with a descriptive message. Exclude secrets, personal data, recordings, backups, build products and generated packages.
 - Verify the commit and report its short hash and test results. If committing is blocked, report the blocker and leave the changes intact.
-- Keep commits local unless the user explicitly requests a push.
+- Check the GitHub main branch before publishing. Preserve remote changes and use a fast-forward update only. Never force-push. If histories differ, apply only the reviewed changes on top of the remote head and verify the resulting files. Stop and report any unresolved conflict.
+- In this workspace, check whether `build/feasibility/history.git` holds the latest local development history before using the primary checkout. Its original remote is a local bundle. Use the GitHub connector when direct Git access is unavailable.
+- Verify the GitHub branch after publishing and report the commit link. If publication fails, retain the local commit and report the unsynced changes.
 
 ## Engineering policy
 
