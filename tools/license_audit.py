@@ -75,7 +75,7 @@ def check(doc):
 def generate():
     doc = json.loads((root/"tools/runtime.spdx.json").read_text())
     doc["creationInfo"] = dict(creators=["Tool: CMST-license-audit-1"], created=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-    doc["name"] = "CMST-0.1.0-development-source-inventory"
+    doc["name"] = "CMST-0.1.0-alpha.1-development-source-inventory"
     doc["comment"] = "Runtime review snapshot plus Qt source candidates. Inclusion in a binary is unverified."
     for module in ("QtBase","QtSvg"):
         tree = root/".tools"/(module.lower()+"-dev")

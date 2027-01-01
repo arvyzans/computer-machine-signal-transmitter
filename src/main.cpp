@@ -20,7 +20,7 @@ struct InterruptScope {
     }
     ~InterruptScope(){signal(SIGINT,previous);}
 };
-static const string help=R"(CM Signal Transmitter 0.1.0  |  Local RSSI research
+static const string help=string("CM Signal Transmitter ")+cm::version+R"(  |  Local RSSI research
 cmst authorize [grant|revoke]   Read Wi-Fi status, channel, noise and RSSI
 cmst gui                         Open the companion CMST.app
 cmst status | hardware | logs | history | sessions | version
@@ -68,7 +68,7 @@ static int command(vector<string> args,bool interactive=false){
         }
         throw PublicError("Companion CMST.app unavailable. Build with CMST_GUI enabled.");
     }
-    if(cmd=="version"){cout<<"CMST 0.1.0\n";return 0;}
+    if(cmd=="version"){cout<<"CMST "<<cm::version<<"\n";return 0;}
     if(cmd=="help"||cmd=="--help"){cout<<help;return 0;}
     if(cmd=="config"){
         if(args.size()==3) configure(args[1],args[2]);

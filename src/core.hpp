@@ -17,6 +17,7 @@
 #include <sqlite3.h>
 
 namespace cm {
+inline constexpr char version[]="0.1.0-alpha.1";
 using std::string;
 using std::vector;
 using std::optional;

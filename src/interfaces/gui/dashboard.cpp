@@ -80,7 +80,7 @@ class Dashboard : public QMainWindow {
         QString recording;
         try{recording=config().record?"on":"off";}
         catch(const PublicError&){recording="unknown (invalid config.toml)";}
-        info->setText("CMST     /     0.1.0\n\n"+qs(machine())+"\n"+(granted?"Wi-Fi authorized":"Restricted")+
+        info->setText("CMST     /     "+qs(cm::version)+"\n\n"+qs(machine())+"\n"+(granted?"Wi-Fi authorized":"Restricted")+
             "\nRaw recording "+recording+"\nCSI unavailable");
         grantButton->setText(granted?"Revoke Wi-Fi access":"Authorize Wi-Fi");
         statusBar()->showMessage(QString("LOCAL ONLY    /    ")+(granted?"AUTHORIZED":"RESTRICTED")+"    /    "+plot->source);

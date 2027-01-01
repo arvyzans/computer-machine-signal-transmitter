@@ -2,7 +2,7 @@
 
 Read [the security policy](SECURITY_POLICY.md) before changing acquisition, storage or permissions. Report sensitive issues using [SECURITY.md](SECURITY.md). Use synthetic examples in issues and tests.
 
-Start from a fresh clone of the private GitHub repository. Create a feature branch from main. Follow the pinned FTXUI checkout and build steps in [DEPENDENCIES.md](DEPENDENCIES.md). Use the optional Qt dashboard only with the reviewed local development prerequisites.
+Start from a fresh clone or fork. Create a feature branch from main. Follow the pinned FTXUI checkout and build steps in [DEPENDENCIES.md](DEPENDENCIES.md). Use the optional Qt dashboard only with the reviewed local development prerequisites.
 
 Run these checks from the project root on macOS.
 

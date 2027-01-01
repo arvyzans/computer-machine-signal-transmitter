@@ -69,3 +69,17 @@ Old Git history, existing installer launchers and older archives may still conta
 Run `tools/stage-source.sh "$FTXUI_SOURCE" /path/to/new-directory` from a clean checkout. It exports the committed CMST snapshot alongside the pinned FTXUI tree, excluding Git history. The archive build path checks all 273 FTXUI files against a fixed manifest digest before configuring. BUILD.txt contains offline build instructions. For release packaging, export FTXUI_SOURCE in the environment. The packaging script rejects unresolved license reviews before building.
 
 The source staging check does not clear Apple system terms, establish Qt source correspondence or authorize redistribution. Keep the dependency inventory, notices and tested target in sync.
+
+## Source alpha review
+
+The v0.1.0-alpha.1 source snapshot contains CMST code, tests, documentation, scripts, CI configuration, the two original Pip text drawings, upstream notices and license texts. The SPDX inventory describes the development environment and potential Qt components. It is not a list of libraries embedded in the source archive.
+
+| Material | Decision for this source snapshot |
+|---|---|
+| CMST and Pip | Include the [project grant](COPYRIGHT) and the complete [GPL-3.0-only](https://spdx.org/licenses/GPL-3.0-only.html) terms. Preserve the original grant and warranty disclaimer. |
+| FTXUI and AHEasing | Include the original [MIT](licenses/FTXUI.txt) and [AHEasing notices](licenses/AHEasing.txt). No implementation or object files from either project are vendored. The build requires the reviewed FTXUI source separately. |
+| Qt Base, SVG, plugins and third-party candidates | Include the CMST adapter code, development evidence and reference license texts. No Qt sources, frameworks, plugins, fonts or third-party implementations are supplied. The 86 metadata candidates remain subject to review if included in a future bundle. |
+| SQLite, Apple SDK and frameworks | No runtime, headers from the SDK or database files are distributed. Builders use their local development environment. |
+| Build and CI tools | Build recipes reference external tools. No GitHub Action, Python runtime, compiler, scanner or Homebrew package is supplied. |
+
+For the reviewed source scope, no additional third-party implementation was identified in the publication tree. This conclusion does not clear any future binary bundle. The independent binary release check remains fail-closed.

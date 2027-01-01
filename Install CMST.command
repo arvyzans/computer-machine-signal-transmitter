@@ -159,7 +159,8 @@ draw() {
   local title='CMST  /  Installer'
   at 1 2 "$red" "● ${yellow}● ${green}●"
   at 1 $(((w-${#title})/2+1)) "$white" "$title"
-  at 1 $((w-10)) "$cyan" "v${version#CMST }"
+  local badge="v${version#CMST }"
+  at 1 $((w-${#badge}-1)) "$cyan" "$badge"
   box 3 1 5 $left Status "$grey"
   at 4 3 "$green" "◆ $state"
   at 5 3 "$white" "macOS  /  $arch  /  $shellName"

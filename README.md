@@ -1,6 +1,10 @@
 # CM Signal Transmitter
 
-Computer Machine Open Source · CMST 0.1.0 · macOS ARM64
+Computer Machine Open Source · **v0.1.0-alpha.1** · macOS ARM64 · GPL-3.0-only
+
+> **Experimental source release.** Start with simulation. Wi-Fi signal changes cannot identify people or establish that an intrusion occurred. Do not rely on CMST for alarms or safety decisions. Local records and backups are unencrypted. Use only networks you are authorized to monitor.
+
+[Build and test](#build-and-test) · [Alpha notes and limitations](RELEASE.md) · [Report a security issue](SECURITY.md)
 
 CMST is a local Wi-Fi signal monitor with an independent terminal client and optional Qt scientific dashboard. It uses CoreWLAN and Network.framework after authorization, with FTXUI for the dashboard and SQLite for local history. It requires no cloud service or administrator access.
 
@@ -8,7 +12,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for local checks, bug reports and pull re
 
 ## Desktop preview
 
-Run `./build/cmst gui` from a GUI-enabled build. The app starts idle with Simulation selected. See the [dashboard guide](docs/DASHBOARD.md), [phase status](docs/PHASES.md) and [security assessment](SECURITY.md). This development build depends on local Qt frameworks. Public release is pending.
+Run `./build/cmst gui` from a GUI-enabled build. The app starts idle with Simulation selected. See the [dashboard guide](docs/DASHBOARD.md), [phase status](docs/PHASES.md) and [security assessment](SECURITY.md). This development build depends on local Qt frameworks. This alpha includes source only. Build the terminal first. No executable, framework, installer ZIP or signed app is supplied.
 
 ## License
 
@@ -31,24 +35,24 @@ Separate directories can hold independent terminal binaries. They share the acco
 
 Open **Install CMST.command** in the extracted package or run `./Install\ CMST.command` from this folder after building `build/cmst`. Use arrows or 1–5 and Enter to install, verify, repair, launch or uninstall. Press Q to quit. Use 80×37 for the full artwork or 66×24 and above for the compact layout. See [installer notes](installer/README.txt) for shell changes and removal details.
 
-Packaging is blocked pending license review. Existing ZIP files and previously configured launchers may contain older builds. For local testing, run the current build directly or repeat setup from the rebuilt project. See [protection and verification](docs/PROTECTION.md).
+Binary packaging is blocked pending distribution review. Existing ZIP files and previously configured launchers may contain older builds. For local testing, run the current build directly or repeat setup from the rebuilt project. See [protection and verification](docs/PROTECTION.md).
 
 ## Start from any directory
 
-Use the installer for your shell. Check your login shell with `echo $SHELL`. Both installers copy the app to `~/.local/bin/transtart` without administrator privileges.
+The examples below assume a built checkout at `~/Downloads/CMST`. Adjust the path to match your checkout. Use the installer for your shell. Check your login shell with `echo $SHELL`. Both installers copy the app to `~/.local/bin/transtart` without administrator privileges.
 
 **Fish** (including Homebrew Fish at `/opt/homebrew/bin/fish`)
 
 ```fish
-source ~/Downloads/pijan/CMST/install-transtart.fish; and transtart
+source ~/Downloads/CMST/install-transtart.fish; and transtart
 ```
 
-This activates the command immediately and saves the directory for future Fish sessions using `fish_add_path`. The .command file uses zsh syntax and cannot be sourced in Fish. Verify the installation with `type -a transtart` and `transtart version`. If you just want to launch the dashboard without installing, run `~/Downloads/pijan/CMST/build/cmst`.
+This activates the command immediately and saves the directory for future Fish sessions using `fish_add_path`. The .command file uses zsh syntax and cannot be sourced in Fish. Verify the installation with `type -a transtart` and `transtart version`. If you just want to launch the dashboard without installing, run `~/Downloads/CMST/build/cmst`.
 
 **Zsh**
 
 ```zsh
-source ~/Downloads/pijan/CMST/install-transtart.command
+source ~/Downloads/CMST/install-transtart.command
 transtart
 ```
 
@@ -131,10 +135,12 @@ In direct command mode, readings go to standard output and event warnings go to 
 Use recent Xcode Command Line Tools, CMake and FTXUI. The default terminal build has no Qt or Ninja requirement. Use the FTXUI revision in [DEPENDENCIES.md](DEPENDENCIES.md).
 
 ```sh
-cmake -S . -B build-terminal -DFTXUI_SOURCE=/absolute/path/to/ftxui -DCMAKE_BUILD_TYPE=Release
-cmake --build build-terminal -j 4
-ctest --test-dir build-terminal --output-on-failure
-./build-terminal/cmst
+git clone --depth 1 --branch v5.0.0 https://github.com/ArthurSonzogni/FTXUI.git build-deps/ftxui
+cmake -S . -B build -DFTXUI_SOURCE="$PWD/build-deps/ftxui" -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j 4
+ctest --test-dir build --output-on-failure
+./build/cmst version
+./build/cmst monitor --simulation --count 10
 ```
 
 ## Data and settings

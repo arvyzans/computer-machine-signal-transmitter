@@ -12,6 +12,11 @@ jobs:
           persist-credentials: false
       - run: brew install gitleaks
       - run: gitleaks dir --redact .
+      - name: Scan full isolated alpha history
+        if: hashFiles('tools/alpha-files.txt') != ''
+        run: |
+          python3 -I tools/source-alpha.py "$RUNNER_TEMP/alpha"
+          gitleaks git --redact --log-opts="--all" "$RUNNER_TEMP/alpha/CMST"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ArthurSonzogni/FTXUI

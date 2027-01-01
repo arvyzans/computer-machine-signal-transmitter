@@ -2,7 +2,7 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "CMST-0.1.0-local-development-arm64",
+  "name": "CMST-0.1.0-alpha.1-development-arm64",
   "documentNamespace": "https://spdx.org/spdxdocs/cmst-9e238d5a-ef4a-488b-831c-25a566ec296f",
   "creationInfo": {
     "creators": [
@@ -14,7 +14,7 @@
     {
       "SPDXID": "SPDXRef-CMST",
       "name": "CM Signal Transmitter",
-      "versionInfo": "0.1.0",
+      "versionInfo": "0.1.0-alpha.1",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "GPL-3.0-only",

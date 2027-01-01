@@ -2,19 +2,19 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "CMST-0.1.0-development-source-inventory",
-  "documentNamespace": "https://spdx.org/spdxdocs/cmst-a8d2082e-c1c9-5941-9873-8e7981787fb4",
+  "name": "CMST-0.1.0-alpha.1-development-source-inventory",
+  "documentNamespace": "https://spdx.org/spdxdocs/cmst-40e94ad2-c6a6-5d17-a0fb-0c06ed22fc79",
   "creationInfo": {
     "creators": [
       "Tool: CMST-license-audit-1"
     ],
-    "created": "2027-01-01T08:16:14Z"
+    "created": "2027-01-01T08:36:19Z"
   },
   "packages": [
     {
       "SPDXID": "SPDXRef-CMST",
       "name": "CM Signal Transmitter",
-      "versionInfo": "0.1.0",
+      "versionInfo": "0.1.0-alpha.1",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "GPL-3.0-only",

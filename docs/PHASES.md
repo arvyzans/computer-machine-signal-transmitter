@@ -19,14 +19,14 @@ Status reflects checks performed on this workspace. No release is certified. The
 | 13 Defensive environment | Disabled, outside production | Requires independent authorization and verified isolation. No honeypot implemented. |
 | 14 Release | Local ARM64 builds, checksum, development CLI ZIP and installer tests | Verified stable Qt, deployment, signing, notarization, performance and long-duration testing, full security review |
 
-## Verification
+## Earlier development checks
 
 - All 12 CTest suites passed with the GUI enabled. The independent clean terminal build passed all 11 non-GUI suites. The two local terminal binaries matched byte for byte.
 - Offscreen rendering covered the six views, signal simulation start and stop, opening a CSV without import, PNG and SVG output, a synthetic spectrum peak, timeline inspection, topology JSON round-trip and invalid edge rejection. A separate idle launch created no observations, grant or session in an isolated home.
 - An existing transtart and the new CLI exchanged synthetic sessions in a private test directory. The additive tables retained database version 2. Old live calibration references require recalibration.
 - Core, feasibility and network tests passed AddressSanitizer and UndefinedBehaviorSanitizer. No claims about ThreadSanitizer, GUI memory safety, LLDB, Apple Instruments, long-duration operation or production deployment.
 - The development terminal archive passed checksum verification, extraction, installation, repair, verification and removal tests with Zsh, Bash and Fish in temporary homes.
-- Use tools/cmst-git for the preserved local history in a managed checkout. Verified snapshots go to private GitHub main. There is no stable release tag.
+- Use tools/cmst-git for the preserved local history in a managed checkout. The alpha source snapshot is independent of earlier development history. There is no stable release tag.
 
 ## Next decision
 

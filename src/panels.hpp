@@ -27,7 +27,7 @@ inline Element page(Elements children){
     return vbox(std::move(children))|color(ink)|bgcolor(navy);
 }
 inline Element header(string section,string state,Color accent,int width){
-    return hbox({label(" cmst v0.1.0 ",ink)|bold,
+    return hbox({label(string(" cmst v")+cm::version+" ",ink)|bold,
         label(width>=68?"─  "+section:""),filler(),label("● "+state+"  ",accent)|bold,
         label(width>=68?now().substr(11,8)+" UTC ":"")});
 }

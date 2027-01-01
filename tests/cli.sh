@@ -3,6 +3,7 @@ set -eu
 export CMST_HOME="$(mktemp -d)"
 trap 'rm -rf "$CMST_HOME"' EXIT
 cmst="$1"
+test "$("$cmst" version)" = "CMST 0.1.0-alpha.1"
 "$cmst" status | grep Restricted
 if "$cmst" doctor; then exit 1; fi
 "$cmst" config interval_ms 100
