@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Redrew Pip as an ASCII fish for both installer layouts.
+- Added a 68-column ASCII fish with layered fins, scales and a fan tail. The installer picks the largest of three sizes that fits.
 
 ## v0.1.0-alpha.1
 

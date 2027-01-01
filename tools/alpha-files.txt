@@ -30,6 +30,7 @@ installer/README.txt
 installer/compact.txt
 installer/package.sh
 installer/radio.txt
+installer/wide.txt
 licenses/AHEasing.txt
 licenses/FTXUI.txt
 licenses/GPL-3.0-only.txt

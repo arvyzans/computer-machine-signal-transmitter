@@ -26,13 +26,15 @@ case $shellName in
   fish|zsh|bash) ;;
   *) shellName=manual ;;
 esac
+wideAsset="$root/installer/wide.txt"
 largeAsset="$root/installer/radio.txt"
 smallAsset="$root/installer/compact.txt"
-[[ -x $app && -f $largeAsset && -f $smallAsset ]] || {
+[[ -x $app && -f $wideAsset && -f $largeAsset && -f $smallAsset ]] || {
   print -u2 'Extract the whole package or build CMST first.'
   exit 1
 }
 version=$("$app" version 2>/dev/null) || { print -u2 'Cannot run CMST on this Mac.'; exit 1; }
+wide=("${(@f)$(<"$wideAsset")}")
 full=("${(@f)$(<"$largeAsset")}")
 small=("${(@f)$(<"$smallAsset")}")
 arch=$(uname -m)
@@ -143,6 +145,7 @@ draw() {
   local -i w=$((COLUMNS>116?116:COLUMNS)) h=$((LINES>39?39:LINES))
   local -i left=$((w*39/100)) i x y
   ((left<29)) && left=29
+  if ((h>=${#wide}+8 && w>=100 && w-left<70)); then left=$((w-70)); fi
   local frame="${reset}${esc}2J" state='Not installed' action=Install
   if ((w<66 || h<24)); then
     at 1 1 "$yellow" 'Resize to 66 × 24 or larger. Q quits.'
@@ -190,9 +193,13 @@ draw() {
   ((h>=26)) && at 20 3 "$grey" 'No administrator needed'
   ((h>=29)) && at 22 3 "$grey" 'Wi-Fi access is optional.'
   box 3 $((left+1)) $((h-6)) $((w-left)) 'CM Signal Transmitter' "$grey"
-  local -i width=28
+  local -i width=33
   art=("${small[@]}")
-  if ((h>=37 && w-left>=46 && ${#full}>16)); then art=("${full[@]}"); width=44; fi
+  if ((w-left>=70 && h>=${#wide}+8)); then
+    art=("${wide[@]}"); width=68
+  elif ((w-left>=46 && h>=${#full}+8)); then
+    art=("${full[@]}"); width=44
+  fi
   x=$((left+1+(w-left-width)/2))
   y=$((3+(h-6-${#art})/2))
   for ((i=1;i<=${#art};i++)); do

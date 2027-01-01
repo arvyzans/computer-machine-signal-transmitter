@@ -9,7 +9,7 @@ The launcher remains usable after the extracted package moves.
 
 For the separate global transtart command, double-click Install CMST.command.
 Use a UTF-8 terminal at least 66 columns wide and 24 rows high.
-For the full artwork use 80 columns and 37 rows or more.
+Use 100 columns and 34 rows for the largest fish or 80 by 30 for standard.
 
 Use the arrow keys or 1–5 to select an action. Enter runs it. Q exits.
 Install copies CMST to ~/.local/bin/transtart and configures your shell.

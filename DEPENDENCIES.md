@@ -9,7 +9,7 @@ Observed in the local ARM64 Release build on 2027-01-01. This inventory includes
 | macOS 27.3.1, SDK 27.3 | Foundation, CoreFoundation, CoreWLAN, Network, libc++, libSystem and libobjc from the OS | Dynamic system components. No SDK redistribution. Individual Apple license review pending. |
 | Build and tests | Apple Clang 21.0.0, CMake 4.5.2, shell scripts, Python 3 and optional Fish | External tools. Python backup uses the standard library and its own SQLite binding. Toolchain, Gitleaks and Actions transitive review pending. |
 | AHEasing | Easing functions from the pinned FTXUI animation.cpp. Confirmed QuadraticIn and CubicOut symbols with nm | [WTFPL version 2](https://spdx.org/licenses/WTFPL.html). Retain [Auerhaus notice](licenses/AHEasing.txt). |
-| Installer | Pip, an original ASCII fish created for CMST. Full and compact drawings in installer/radio.txt and installer/compact.txt | GPL-3.0-only with CMST. No external font or image asset. |
+| Installer | Pip, an original ASCII fish created for CMST. Wide, standard and compact drawings in installer/wide.txt, installer/radio.txt and installer/compact.txt | GPL-3.0-only with CMST. No external font or image asset. |
 
 ## Rebuild and provenance
 
@@ -72,7 +72,7 @@ The source staging check does not clear Apple system terms, establish Qt source 
 
 ## Source alpha review
 
-The v0.1.0-alpha.1 source snapshot contains CMST code, tests, documentation, scripts, CI configuration, the two original Pip text drawings, upstream notices and license texts. The SPDX inventory describes the development environment and potential Qt components. It is not a list of libraries embedded in the source archive.
+The v0.1.0-alpha.1 source snapshot contains CMST code, tests, documentation, scripts, CI configuration, the original Pip text drawings, upstream notices and license texts. The SPDX inventory describes the development environment and potential Qt components. It is not a list of libraries embedded in the source archive.
 
 | Material | Decision for this source snapshot |
 |---|---|

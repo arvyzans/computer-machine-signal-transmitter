@@ -17,7 +17,7 @@ ctest --test-dir "$tmp/compile" --output-on-failure
 cp "$tmp/compile/cmst" "$folder/build/cmst"
 cd "$folder/source/CMST"
 cp cmst-installer "Enable cmst-installer.command" "Install CMST.command" install-transtart.command install-transtart.fish "$folder/"
-cp installer/radio.txt installer/compact.txt "$folder/installer/"
+cp installer/wide.txt installer/radio.txt installer/compact.txt "$folder/installer/"
 cp licenses/FTXUI.txt licenses/AHEasing.txt "$folder/licenses/"
 cp LICENSE COPYRIGHT THIRD_PARTY_NOTICES.txt DEPENDENCIES.md "$folder/"
 cp installer/README.txt "$folder/README.txt"

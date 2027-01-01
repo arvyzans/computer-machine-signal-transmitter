@@ -25,7 +25,7 @@ assert "Hold" in audit["screen"]("unreviewed")
 assert "Exclude GPL-2.0-only" in audit["screen"]("FTL OR GPL-2.0-only")
 result = subprocess.run([sys.executable,"-I",str(script),"--release"],capture_output=True,text=True)
 assert result.returncode == 1 and "Release blocked by unresolved license review" in result.stderr
-for file,width,height in [("radio.txt",44,29),("compact.txt",28,15)]:
+for file,width,height in [("wide.txt",68,26),("radio.txt",44,22),("compact.txt",33,15)]:
     lines = (root/"installer"/file).read_text().splitlines()
     assert len(lines)<=height and max(map(len,lines))<=width
     assert all(line.isascii() and line.isprintable() for line in lines)

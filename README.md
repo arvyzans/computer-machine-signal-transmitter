@@ -24,7 +24,7 @@ Copyright (C) 2027 Computer Machine Open Source and CMST contributors. CMST and 
 
 ## Install into the current directory
 
-The installer displays Pip the ASCII fish in [full](installer/radio.txt) or [compact](installer/compact.txt) form depending on terminal size. If you previously installed the robot version, rerun `./cmst-installer --setup` to refresh the embedded artwork.
+The installer displays Pip the ASCII fish in [wide](installer/wide.txt), [standard](installer/radio.txt) or [compact](installer/compact.txt) form depending on terminal size. If you already have a launcher, rerun `./cmst-installer --setup` to refresh the embedded artwork.
 
 Once per account, double-click **Enable cmst-installer.command** or run `./cmst-installer --setup` from a built project or an extracted terminal ZIP. This creates a self-contained launcher in `~/.local/bin`. It configures the current login shell if needed. Open a new terminal, then choose any writable directory.
 
@@ -39,7 +39,7 @@ Separate directories can hold independent terminal binaries. They share the acco
 
 ## Interactive installer
 
-Open **Install CMST.command** in the extracted package or run `./Install\ CMST.command` from this folder after building `build/cmst`. Use arrows or 1–5 and Enter to install, verify, repair, launch or uninstall. Press Q to quit. Use 80×37 for the full artwork or 66×24 and above for the compact layout. See [installer notes](installer/README.txt) for shell changes and removal details.
+Open **Install CMST.command** in the extracted package or run `./Install\ CMST.command` from this folder after building `build/cmst`. Use arrows or 1–5 and Enter to install, verify, repair, launch or uninstall. Press Q to quit. Use at least 100×34 for the largest fish, 80×30 for the standard drawing or 66×24 for compact mode. See [installer notes](installer/README.txt) for shell changes and removal details.
 
 Binary packaging is blocked pending distribution review. Existing ZIP files and previously configured launchers may contain older builds. For local testing, run the current build directly or repeat setup from the rebuilt project. See [protection and verification](docs/PROTECTION.md).
 
