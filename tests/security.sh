@@ -20,6 +20,11 @@ reject export 1.0 "$root/out.csv"
 reject inspect "$root/PRIVATE_VALUE"
 reject config interval_ms 99999999999999999999999999
 "$cmst" status | grep Authorized
+echo 'threshold = invalid' > "$CMST_HOME/config.toml"
+"$cmst" authorize revoke | grep Restricted
+reject authorize grant
+echo 'threshold = 3' > "$CMST_HOME/config.toml"
+"$cmst" status | grep Restricted
 CMST_HOME="$root/two"
 "$cmst" status | grep Restricted
 chmod 755 "$CMST_HOME"

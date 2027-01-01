@@ -26,7 +26,7 @@ Status reflects checks performed on this workspace. No release is certified. The
 - An existing transtart and the new CLI exchanged synthetic sessions in a private test directory. The additive tables retained database version 2. Old live calibration references require recalibration.
 - Core, feasibility and network tests passed AddressSanitizer and UndefinedBehaviorSanitizer. No claims about ThreadSanitizer, GUI memory safety, LLDB, Apple Instruments, long-duration operation or production deployment.
 - The development terminal archive passed checksum verification, extraction, installation, repair, verification and removal tests with Zsh, Bash and Fish in temporary homes.
-- The local feature branch is saved separately because the workspace sandbox blocks writes to the primary .git directory. No branch was pushed or tagged as a stable release.
+- Use tools/cmst-git for the preserved local history in a managed checkout. Verified snapshots go to private GitHub main. There is no stable release tag.
 
 ## Next decision
 

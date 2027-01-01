@@ -89,6 +89,11 @@ Store::Store(Access access){
         sql("CREATE INDEX IF NOT EXISTS traffic_time ON traffic_samples(utc)");
         sql("CREATE INDEX IF NOT EXISTS traffic_series ON traffic_samples(series)");
         sql("CREATE TABLE IF NOT EXISTS calibration_details(key TEXT PRIMARY KEY REFERENCES profiles(key) ON DELETE CASCADE, variance REAL, hz REAL, duration_ms INTEGER, count INTEGER)");
+        // Revocation must remain possible when settings or retention fail.
+        if(access==Access::Authorization){
+            sql("COMMIT");
+            return;
+        }
         auto age="-"+to_string(config().retention_days)+" days";
         // A running monitor holds an exclusive lock. A crash releases it automatically.
         for(auto& row:sql("SELECT id FROM sessions WHERE utc < strftime('%Y-%m-%dT%H:%M:%fZ','now',?) LIMIT 10000",{age})){
@@ -152,6 +157,7 @@ string Store::save(const vector<Sample>& rows){
 }
 void Store::visitSession(const string& id,const SampleVisitor& visitor){
     long long cursor=-1;
+    string previousUTC;
     size_t count=0;
     sql("BEGIN");
     try{
@@ -169,6 +175,8 @@ void Store::visitSession(const string& id,const SampleVisitor& visitor){
             }
             if(page.empty())break;
             validate(page);
+            if(page.front().utc<previousUTC) throw PublicError("Stored timestamps move backward");
+            previousUTC=page.back().utc;
             bool more=true;
             for(auto& s:page)if(!visitor(s)){more=false;break;}
             if(!more||page.size()<512)break;

@@ -1,17 +1,18 @@
 name: macOS
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
   terminal:
+    timeout-minutes: 30
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - run: brew install gitleaks
       - run: gitleaks dir --redact .
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ArthurSonzogni/FTXUI
           ref: cdf28903a7781f97ba94d30b79c3a4b0c97ccce7
@@ -20,3 +21,5 @@ jobs:
       - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DFTXUI_SOURCE="$PWD/build-deps/ftxui"
       - run: cmake --build build
       - run: ctest --test-dir build --output-on-failure
+      - run: python3 -I tests/installer.py .
+      - run: python3 -I tools/license_audit.py

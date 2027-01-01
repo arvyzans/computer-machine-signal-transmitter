@@ -1,0 +1,18 @@
+# Corresponding source archives have no Git metadata. Verify every file,
+# including build scripts, before allowing CMake to execute the subproject.
+file(GLOB_RECURSE inputs LIST_DIRECTORIES true RELATIVE "${FTXUI_SOURCE}" "${FTXUI_SOURCE}/*")
+list(SORT inputs)
+set(manifest "")
+foreach(input IN LISTS inputs)
+  if(IS_SYMLINK "${FTXUI_SOURCE}/${input}")
+    message(FATAL_ERROR "Unexpected symlink in FTXUI source")
+  endif()
+  if(NOT IS_DIRECTORY "${FTXUI_SOURCE}/${input}")
+    file(SHA256 "${FTXUI_SOURCE}/${input}" digest)
+    string(APPEND manifest "${digest}  ${input}\n")
+  endif()
+endforeach()
+string(SHA256 snapshot "${manifest}")
+if(NOT snapshot STREQUAL "2c97a64caa98159ea40b20c4d1d098ea860e7c1ae6bbfd476f4b6de1a01a5004")
+  message(FATAL_ERROR "Unexpected FTXUI snapshot ${snapshot}")
+endif()

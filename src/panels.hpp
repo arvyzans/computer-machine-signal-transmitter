@@ -44,15 +44,18 @@ inline Element cards(int width,Elements panels){
 }
 
 struct Overview {
-    Config cfg=config();
+    Config cfg;
+    bool configured=true;
     string model=machine();
     bool busy=radioBusy(),authorized;
     int live=0,sim=0,imports=0,total=0;
     string events,profiles;
     Rows recent;
     Overview(){
-        Store db;
+        Store db(Store::Access::Authorization);
         authorized=db.allowed();
+        try{cfg=config();}
+        catch(const PublicError&){configured=false;model+=" · Invalid config.toml";}
         for(auto& r:db.sql("SELECT mode,count(*) FROM sessions GROUP BY mode")){
             int n=std::stoi(r[1]);
             total+=n;
@@ -110,17 +113,17 @@ inline Element dashboard(const Overview& o,Element menu,int index,Dimensions d){
     if(wide){
         rows.push_back(cards(w,{
             box(" ","sampling",blue,vbox({
-                pairRow("Source","RSSI",blue),pairRow("Interval",format("{} ms",o.cfg.interval_ms)),
-                pairRow("Target",format("{:.1f} Hz",1000./o.cfg.interval_ms)),pairRow("CSI","N/A")})),
+                pairRow("Source","RSSI",blue),pairRow("Interval",o.configured?format("{} ms",o.cfg.interval_ms):"N/A"),
+                pairRow("Target",o.configured?format("{:.1f} Hz",1000./o.cfg.interval_ms):"N/A"),pairRow("CSI","N/A")})),
             box(" ","readiness",purple,vbox({
                 pairRow("Profiles",o.profiles,purple),pairRow("Window","6 reads"),
                 pairRow("Timeout","30 s"),pairRow("Link","Unchecked")})),
             box(" ","alerts",gold,vbox({
-                pairRow("Threshold",format("{:g}",o.cfg.threshold),gold),pairRow("Saved",o.events),
+                pairRow("Threshold",o.configured?format("{:g}",o.cfg.threshold):"N/A",gold),pairRow("Saved",o.events),
                 pairRow("Output","Terminal"),pairRow("Status","Idle")})),
             box(" ","storage",orange,vbox({
-                pairRow("Database","SQLite"),pairRow("Recording",o.cfg.record?"On":"Off",orange),
-                pairRow("Retention",format("{} d",o.cfg.retention_days)),pairRow("Imports",std::to_string(o.imports))}))
+                pairRow("Database","SQLite"),pairRow("Recording",!o.configured?"N/A":o.cfg.record?"On":"Off",orange),
+                pairRow("Retention",o.configured?format("{} d",o.cfg.retention_days):"N/A"),pairRow("Imports",std::to_string(o.imports))}))
         }));
     }
     Elements table;

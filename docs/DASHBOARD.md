@@ -32,13 +32,13 @@ The spectrum displays a mean-removed projection of the most recent 8–256 usabl
 
 **Network operator** reads the Mac interface and OS-reported gateway. It does not enumerate peers. **Traffic analytics** requires separate consent to sample local byte counters for up to an hour. The second prompt controls optional SQLite persistence. The traffic plot shows local Mac download and upload, including local traffic. Totals sum only valid measurement intervals. Gaps, counter decreases and index changes invalidate an interval. Unavailable interfaces stop the task. Counters cannot identify internet usage or attribute activity to another device.
 
-Use **Traffic → Last saved timeline** to view the most recent recorded series. The database retains valid intervals with UTC and elapsed timestamps. Traffic CSV and JSON exports contain numerical data for the retained series. The file manager currently opens RSSI and topology data. External traffic files are export-only.
+Use **Traffic → Last saved timeline** to view the most recent recorded series. The database retains valid intervals with UTC and elapsed timestamps. Traffic CSV and JSON exports include valid intervals within the visible time window, ending at the selected cursor. The file manager currently opens RSSI and topology data. External traffic files are export-only.
 
 ## Files
 
-Open a CSV or JSON signal recording for read-only inspection, compare two datasets by whole-file mean and population SD, or replay with recorded timing. CSV previews stream through validation. Database previews page through 512 samples at a time. JSON parsing, explicit imports and timed file replay still materialize bounded datasets. The file limit is 64 MiB and 500,000 readings. Recorded history has no inferred route, live calibration or fabricated client list.
+Open a CSV or JSON signal recording for read-only inspection, compare two datasets by whole-file mean and population SD, or replay with recorded timing. CSV previews stream through validation. Database previews page through 512 samples at a time. JSON parsing, explicit imports and timed file replay still materialize bounded datasets. CSV input is limited to 64 MiB and JSON to 8 MiB. Both are limited to 500,000 readings. Recorded history has no inferred route, live calibration or fabricated client list.
 
-Choose **File → Import to database** to persist a validated recording. Select session IDs from Session history. Delete individual sessions, profiles or traffic history through the corresponding menus. Exporting a signal dataset writes raw readings in the visible time window. PNG and SVG show the plot. Review addresses and local details before exporting. Existing files are not overwritten.
+Choose **File → Import to database** to persist a validated recording. Select session IDs from Session history. Delete individual sessions, profiles or traffic history through the corresponding menus. Exporting a signal dataset writes raw readings in the visible time window. PNG and SVG show the plot. Review addresses and local details before exporting. Exports use a private temporary file in the destination directory followed by exclusive atomic publication. Existing files are preserved. A forced shutdown may leave a hidden temporary file.
 
 ## Topology files
 

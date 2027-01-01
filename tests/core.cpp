@@ -51,9 +51,33 @@ int main(){
         CHECK(!db.load(db.save(b))[1].dbm);
         run({"replay",0,false,false,b},stop,quiet,[](Frame f){CHECK(!f.score);});
     }
+    auto dest=home()/"atomic.csv";
+    rejects([&]{atomicExport(dest,[&](FILE* f){
+        fputs("partial",f);
+        CHECK(!fs::exists(dest));
+        throw PublicError("Simulated interruption");
+    });});
+    CHECK(!fs::exists(dest));
+    rejects([&]{atomicExport(dest,[&](FILE* f){
+        fputs("unpublished",f);
+        std::ofstream(dest)<<"existing";
+    });});
+    string retained;
+    std::ifstream(dest)>>retained;
+    CHECK(retained=="existing");
+    for(auto& item:fs::directory_iterator(home()))
+        CHECK(!item.path().filename().string().starts_with(".cmst-export."));
     vector<Sample> large(1100,a[0]);
     for(size_t i=0;i<large.size();++i)large[i].ms=i;
     auto saved=db.save(large);
+    auto backwards=a;
+    backwards[1].utc="2000-01-01T00:00:00.000Z";
+    rejects([&]{db.save(backwards);});
+    std::ofstream(home()/"backwards.json")<<jsonEncode(backwards);
+    rejects([&]{readFile(home()/"backwards.json");});
+    std::ofstream(home()/"backwards.csv")<<"timestamp_utc,elapsed_ms,source,rssi_dbm,valid\n"
+        <<"2026-01-01T00:00:01.000Z,0,RSSI,-50,true\n2026-01-01T00:00:00.000Z,1000,RSSI,-51,true\n";
+    rejects([&]{readFile(home()/"backwards.csv");});
     CHECK(db.load(saved).back().ms==1099);
     int visits=0;
     db.visitSession(saved,[&](const Sample&){return ++visits<513;});

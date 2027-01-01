@@ -37,3 +37,6 @@ CMST.bundle
 /.cmst-stage.*/
 
 !tools/runtime.spdx.json
+
+# Private Git metadata for managed workspaces with a read-only .git
+/.cmst-history/

@@ -140,10 +140,12 @@ class Registry:public QDialog {
             QSvgGenerator svg;svg.setOutputDevice(&buffer);svg.setSize(view->size());svg.setViewBox(view->rect());
             QPainter p(&svg);view->render(&p);
         }
-        QFile output(path);
-        if(bytes.isEmpty()||!output.open(QIODevice::NewOnly|QIODevice::WriteOnly)||output.write(bytes)!=bytes.size()||!output.flush())
-            details->setText("Export failed. Choose a new file with a supported extension.");
-        else details->setText("Saved. JSON includes all observations, including filtered devices.");
+        try{
+            exportBytesToFile(path.toStdString(),{bytes.constData(),size_t(bytes.size())});
+            details->setText("Saved. JSON includes all observations, including filtered devices.");
+        }catch(const std::exception& e){
+            details->setText(QString::fromStdString(safeError(e)));
+        }
     }
 public:
     Registry(QWidget* parent,QList<Snapshot> snapshots):QDialog(parent),history(std::move(snapshots)){

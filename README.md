@@ -4,6 +4,8 @@ Computer Machine Open Source · CMST 0.1.0 · macOS ARM64
 
 CMST is a local Wi-Fi signal monitor with an independent terminal client and optional Qt scientific dashboard. It uses CoreWLAN and Network.framework after authorization, with FTXUI for the dashboard and SQLite for local history. It requires no cloud service or administrator access.
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local checks, bug reports and pull requests.
+
 ## Desktop preview
 
 Run `./build/cmst gui` from a GUI-enabled build. The app starts idle with Simulation selected. See the [dashboard guide](docs/DASHBOARD.md), [phase status](docs/PHASES.md) and [security assessment](SECURITY.md). This development build depends on local Qt frameworks. Public release is pending.
@@ -137,7 +139,7 @@ ctest --test-dir build-terminal --output-on-failure
 
 ## Data and settings
 
-The default directory is `~/Library/Application Support/CMST`. Set `CMST_HOME` to isolate test data. SQLite schema v2 with additive traffic and calibration detail tables stores consent, diagnostics, calibration, session summaries, events, imports and optionally samples with EMA and variance. No raw sample recording by default. Calibration profiles and event summaries are still saved. Explicit imports persist the dataset. Database files are local and unencrypted. Retention applies on database open by record creation time. Deleting expired rows makes database space reusable.
+The default directory is `~/Library/Application Support/CMST`. Set `CMST_HOME` to isolate test data. SQLite schema v2 with additive traffic and calibration detail tables stores consent, diagnostics, calibration, session summaries, events, imports and optionally samples with EMA and variance. No raw sample recording by default. Calibration profiles and event summaries are still saved. Explicit imports persist the dataset. Database files are local and unencrypted. Normal database opens apply retention by record creation time. Authorization controls skip retention so invalid settings cannot block revocation. Deleting expired rows makes database space reusable.
 
 ```sh
 ./build/cmst config
@@ -164,7 +166,7 @@ The first configuration change writes config.toml. The parser supports this smal
 | retention_days | 30 | 1–3650 |
 | distance_mm | 0 | Whole millimeters, 0 clears the manual distance |
 
-CSV uses unquoted UTF-8 scalar fields. The five required columns are timestamp_utc,elapsed_ms,source,rssi_dbm,valid. Exports append data_origin,interface,channel,band. A five-column file has unknown origin. Timestamps use YYYY-MM-DDTHH:MM:SS.sssZ. Elapsed milliseconds increase strictly, source is RSSI, and a missing reading has a blank rssi_dbm and valid=false. Channel 0 means unavailable. JSON v1 includes schema_version, measurement_source, measurement_unit, data_origin, csi_supported and samples. Missing RSSI is null. Replay always displays its recorded origin separately. Imported provenance is self-reported.
+CSV uses unquoted UTF-8 scalar fields. The five required columns are timestamp_utc,elapsed_ms,source,rssi_dbm,valid. Exports append data_origin,interface,channel,band. A five-column file has unknown origin. Timestamps use YYYY-MM-DDTHH:MM:SS.sssZ. UTC must never move backward. Elapsed milliseconds increase strictly, source is RSSI, and a missing reading has a blank rssi_dbm and valid=false. Channel 0 means unavailable. JSON v1 includes schema_version, measurement_source, measurement_unit, data_origin, csi_supported and samples. Missing RSSI is null. Replay always displays its recorded origin separately. Imported provenance is self-reported.
 
 CSV inputs are limited to 64 MiB and JSON inputs to 8 MiB. Both allow up to 500,000 rows. Recorded sessions stop at 500,000 samples. Use CSV for exports above 50,000 rows or 8 MiB of JSON.
 
@@ -180,6 +182,13 @@ CSV inputs are limited to 64 MiB and JSON inputs to 8 MiB. Both allow up to 500,
 
 Use separate macOS accounts for separate users. Anyone running software under your account can access your data. CMST has no web login or network service. The grant prompt controls Wi-Fi collection. Use a private directory owned by your account (mode 0700) for CMST_HOME. Release builds are the default. Keep the system SQLite library current through macOS updates.
 
-Run `python3 -I backup.py` to snapshot the default account database into the private `~/Library/Application Support/CMST/backups/` directory. Each successful run replaces today's snapshot and removes dated snapshots seven days old or older. The script checks database integrity before replacing a snapshot. It excludes config.toml and custom CMST_HOME directories. Scheduling is separate from installation.
+Run `python3 -I backup.py` to snapshot the default account database into the private `~/Library/Application Support/CMST/backups/` directory. Each successful run replaces today's snapshot and removes dated snapshots seven days old or older. The script checks schema version, required tables and columns, database integrity and foreign keys before replacement. A database with no application rows cannot replace an existing daily snapshot. It excludes config.toml and custom CMST_HOME directories. Scheduling is separate from installation.
 
 Snapshots include consent, calibration and history. They are unencrypted and may retain deleted records until rotated. Never distribute the workspace or its hidden directories. Keep a separate encrypted copy for disk failure recovery. To inspect a restore, copy a snapshot to a new private directory as cmst.sqlite3, point CMST_HOME at that directory and run `transtart sessions`. Normal retention rules apply on open. Check authorization before using restored data.
+
+
+## Local validation
+
+To exercise hardware stability, use only an authorized Mac with an existing CMST Wi-Fi grant. Run `tests/hardware-soak.sh ./build/cmst` and confirm at the prompt. The test repeats read-only diagnostic windows for an hour and stops on failure. It does not create grants or save raw measurements. This tests intermittent diagnostic availability, not continuous sampling or hardware refresh frequency.
+
+Use `./tools/cmst-git status -sb` in a managed workspace with a read-only primary checkout. The wrapper selects the preserved development history outside the build directory when present. A normal clone uses Git directly.

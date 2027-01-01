@@ -76,10 +76,12 @@ class Dashboard : public QMainWindow {
         dlg->resize(780,440);dlg->show();
     }
     void status(){
-        auto cfg=config();
-        granted=Store().allowed();
+        granted=Store(Store::Access::Authorization).allowed();
+        QString recording;
+        try{recording=config().record?"on":"off";}
+        catch(const PublicError&){recording="unknown (invalid config.toml)";}
         info->setText("CMST     /     0.1.0\n\n"+qs(machine())+"\n"+(granted?"Wi-Fi authorized":"Restricted")+
-            "\nRaw recording "+(cfg.record?"on":"off")+"\nCSI unavailable");
+            "\nRaw recording "+recording+"\nCSI unavailable");
         grantButton->setText(granted?"Revoke Wi-Fi access":"Authorize Wi-Fi");
         statusBar()->showMessage(QString("LOCAL ONLY    /    ")+(granted?"AUTHORIZED":"RESTRICTED")+"    /    "+plot->source);
     }
@@ -173,11 +175,13 @@ class Dashboard : public QMainWindow {
         });
     }
     void authorize(){
-        if(Store().allowed()){
-            stop=true;Store().authorize(false);
+        Store access(Store::Access::Authorization);
+        if(access.allowed()){
+            stop=true;access.authorize(false);
             notice->setText("Access revoked. Active acquisition stopping.");
         }else if(confirm("Allow local Wi-Fi status, signal, noise, channel, link rate, local IP and gateway information? Traffic has a separate prompt.")){
-            Store().authorize(true);
+            (void)config();
+            access.authorize(true);
         }
         status();
     }
@@ -409,7 +413,9 @@ class Dashboard : public QMainWindow {
         }else if(plot->mode==TrafficView){
             QJsonArray data;
             if(ext=="csv")bytes="utc,elapsed_s,interval_s,down_bit_s,up_bit_s,rx_bytes,tx_bytes,scope\n";
-            for(auto& t:plot->traffic){
+            const int end=plot->endIndex();
+            for(int i=plot->firstIndex();i<=end;++i){
+                const auto& t=plot->traffic[i];
                 if(!t.valid)continue;
                 if(ext=="csv")bytes+=QByteArray::fromStdString(std::format("{},{},{},{},{},{},{},local_mac_wifi\n",
                     t.utc,t.elapsed,t.rate.seconds,t.rate.downBps,t.rate.upBps,t.received,t.sent));
@@ -431,13 +437,11 @@ class Dashboard : public QMainWindow {
         if((ext=="json"||ext=="csv")&&plot->mode!=Topology&&plot->mode!=TrafficView){
             vector<Sample> samples;
             int end=plot->endIndex();
-            for(int i=std::max(0,end-plot->window+1);i<=end;++i)samples.push_back(plot->readings[i].frame.sample);
+            for(int i=plot->firstIndex();i<=end;++i)samples.push_back(plot->readings[i].frame.sample);
             writeFile(file.toStdString(),samples);
         }else{
             auto bytes=exportBytes(ext);
-            QFile out(file);
-            if(bytes.isEmpty()||!out.open(QIODevice::NewOnly|QIODevice::WriteOnly))throw PublicError("Choose a new writable file");
-            if(out.write(bytes)!=bytes.size()||!out.flush()){out.remove();throw PublicError("Export failed");}
+            exportBytesToFile(file.toStdString(),{bytes.constData(),size_t(bytes.size())});
         }
         notice->setText("Export complete");
     }
@@ -552,6 +556,12 @@ public:
             while(!condition()&&clock.elapsed()<5000){QApplication::processEvents();QThread::msleep(5);}
             return condition();
         };
+        Store().authorize(true);
+        std::ofstream(home()/"config.toml")<<"threshold = invalid\n";
+        status();
+        grantButton->click();
+        if(granted||Store(Store::Access::Authorization).allowed())return false;
+        fs::remove(home()/"config.toml");
         configure("interval_ms","100");
         startButton->click();
         if(!waitFor([this]{return plot->readings.size()>=4;}))return false;
@@ -587,7 +597,20 @@ public:
                 Registry dialog(this,graph);dialog.show();QApplication::processEvents();
                 if(dialog.grab().isNull())return false;
             }
-            if(i==TrafficView&&!exportBytes("csv").contains("local_mac_wifi"))return false;
+            if(i==TrafficView){
+                for(int n=2;n<=16;++n)plot->traffic.push_back({now(),double(n),{1,8,8},1,1,n!=6});
+                plot->window=8;freeze(10);
+                auto csv=exportBytes("csv");
+                auto data=QJsonDocument::fromJson(exportBytes("json")).object()["samples"].toArray();
+                if(data.size()!=7||csv.count("local_mac_wifi")!=7)return false;
+                int row=0;
+                for(int n=4;n<=11;++n){
+                    if(n==6)continue;
+                    if(data[row++].toObject()["elapsed_s"].toInt()!=n||
+                       !csv.contains(QByteArray(",")+QByteArray::number(n)+",1,8,8,1,1,")) return false;
+                }
+                plot->window=120;freeze(-1);
+            }
         }
         mode->setCurrentIndex(Signal);freeze(35);if(plot->endIndex()!=35)return false;
         freeze(-1);QApplication::processEvents();

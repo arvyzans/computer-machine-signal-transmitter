@@ -13,7 +13,7 @@ Observed in the local ARM64 Release build on 2027-01-01. This inventory includes
 
 ## Rebuild and provenance
 
-Use an existing reviewed FTXUI checkout. Confirm the Git revision and clean tree first. CI selects the observed commit. Matching license hashes alone do not authenticate source. CMake now requires the pinned clean Git checkout. The unverified installed-package fallback is disabled.
+Use an existing reviewed FTXUI checkout. Confirm the Git revision and clean tree first. CI selects the observed commit. Matching license hashes alone do not authenticate source. CMake requires the pinned clean Git checkout or its exact, hash-verified source snapshot. The unverified installed-package fallback is disabled.
 
 ```sh
 git -C "$FTXUI_SOURCE" rev-parse HEAD
@@ -36,7 +36,7 @@ Reviewed use of dynamically loaded local Core, Gui, DBus, Widgets, SVG and platf
 
 ## GPL version 3 compatibility review
 
-**Terminal.** The release linker command includes FTXUI component, DOM and screen archives. The [MIT grant](licenses/FTXUI.txt) permits redistribution with its notice. The embedded easing functions carry their own permissive terms. No conflict was identified in those two grants. Preserve both notices and provide the complete corresponding source for the exact executable, including the pinned FTXUI source, build scripts and any changes. The current packaging script does not assemble that source distribution.
+**Terminal.** The release linker command includes FTXUI component, DOM and screen archives. The [MIT grant](licenses/FTXUI.txt) permits redistribution with its notice. The embedded easing functions carry their own permissive terms. No conflict was identified in those two grants. Preserve both notices and provide the complete corresponding source for the exact executable, including the pinned FTXUI source, build scripts and any changes. The packaging script stages both trees and builds the executable from those sources.
 
 **System libraries.** On this Mac, `otool -L build/cmst` showed only system paths under /usr/lib and /System/Library. SQLite is supplied by macOS. Do not apply the [upstream dedication](https://www.sqlite.org/copyright.html) to every Apple change. Confirm the [GPL system library definition and source obligations](https://spdx.org/licenses/GPL-3.0-only.html) for the actual target and distribution method. No Apple binaries are included in the repository.
 
@@ -63,3 +63,9 @@ The generator screened 86 source candidates from 75 Qt Base attribution files. T
 The project, FTXUI and AHEasing have concluded licenses. Four runtime entries (Apple libraries, system SQLite, Qt Base and Qt SVG) and the 86 source candidates lack final distribution conclusions. These are not 90 known violations. The conservative release check still blocks ZIP creation. Reconcile the actual target, static inputs, runtime plugins, notices and corresponding source before authorizing distribution. Build tools and CI services are outside the application inventory. No security certification or legal clearance is implied.
 
 Old Git history, existing installer launchers and older archives may still contain retired third-party artwork. Regenerate launchers with `./cmst-installer --setup`. Distribute only reviewed snapshots and newly built artifacts.
+
+## Preparing corresponding source
+
+Run `tools/stage-source.sh "$FTXUI_SOURCE" /path/to/new-directory` from a clean checkout. It exports the committed CMST snapshot alongside the pinned FTXUI tree, excluding Git history. The archive build path checks all 273 FTXUI files against a fixed manifest digest before configuring. BUILD.txt contains offline build instructions. For release packaging, export FTXUI_SOURCE in the environment. The packaging script rejects unresolved license reviews before building.
+
+The source staging check does not clear Apple system terms, establish Qt source correspondence or authorize redistribution. Keep the dependency inventory, notices and tested target in sync.

@@ -1,0 +1,9 @@
+#!/bin/sh
+# Use the preserved history in managed workspaces. Normal clones use .git.
+set -eu
+root=$(CDPATH= cd "$(dirname "$0")/.." && pwd -P)
+cd "$root"
+if [ -d .cmst-history/repository.git ]; then
+    exec git --git-dir="$root/.cmst-history/repository.git" --work-tree="$root" "$@"
+fi
+exec git "$@"

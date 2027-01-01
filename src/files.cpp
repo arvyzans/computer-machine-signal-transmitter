@@ -98,7 +98,7 @@ static const string header="timestamp_utc,elapsed_ms,source,rssi_dbm,valid";
 struct Validation {
     size_t count=0;
     long long prev=-1;
-    string origin;
+    string origin,previousUTC;
     void check(const Sample& s){
         if(++count>500000) throw PublicError("Sample limit exceeded");
         if(count==1)origin=s.origin;
@@ -115,6 +115,8 @@ struct Validation {
            !regex_match(s.device,name)||s.channel<0||s.channel>255||
            (!s.band.empty()&&s.band!="2.4 GHz"&&s.band!="5 GHz"&&s.band!="6 GHz"))
             throw PublicError("Invalid measurement at "+s.utc);
+        if(s.utc<previousUTC) throw PublicError("UTC timestamps move backward at row "+to_string(count));
+        previousUTC=s.utc;
         prev=s.ms;
     }
     void finish()const{if(!count) throw PublicError("Expected 1–500000 samples");}
@@ -189,23 +191,46 @@ vector<Sample> readFile(fs::path p){
     visitFile(p,[&](const Sample& s){a.push_back(s);return true;});
     return a;
 }
+void atomicExport(const fs::path& destination,const function<void(FILE*)>& produce){
+    // Stage alongside the destination so the exclusive rename stays on one volume.
+    string temp=(destination.parent_path()/".cmst-export.XXXXXX").string();
+    int fd=mkstemp(temp.data());
+    if(fd<0) throw PublicError("Cannot stage export");
+    struct Cleanup {
+        const string& path;
+        bool active=true;
+        ~Cleanup(){if(active)unlink(path.c_str());}
+    } cleanup{temp};
+    unique_ptr<FILE,decltype(&fclose)> file(fdopen(fd,"wb"),fclose);
+    if(!file){close(fd);throw PublicError("Cannot open export stream");}
+    produce(file.get());
+    if(ferror(file.get())||fflush(file.get())||fsync(fd)||fclose(file.release()))
+        throw PublicError("Export failed");
+    if(renamex_np(temp.c_str(),destination.c_str(),RENAME_EXCL))
+        throw PublicError(errno==EEXIST?"Choose a new filename":"Cannot publish export");
+    cleanup.active=false;
+}
+static void writeChunk(FILE* file,string_view text){
+    if(fwrite(text.data(),1,text.size(),file)!=text.size())throw PublicError("Export failed");
+}
+void exportBytesToFile(const fs::path& path,string_view bytes){
+    if(bytes.empty()) throw PublicError("No export data");
+    atomicExport(path,[&](FILE* f){writeChunk(f,bytes);});
+}
 void writeFile(fs::path p,const vector<Sample>& a){
     validate(a);
-    if(p.extension()!=".csv"&&p.extension()!=".json") throw PublicError("Choose .csv or .json");
-    if(p.extension()==".json"&&a.size()>50000) throw PublicError("Large datasets require CSV");
-    auto json=p.extension()==".json"?jsonEncode(a):string{};
-    if(json.size()>8*1024*1024) throw PublicError("Large datasets require CSV");
-    std::unique_ptr<FILE,decltype(&fclose)> f(fopen(p.c_str(),"wx"),fclose);
-    if(!f) throw PublicError(errno==EEXIST?"Choose a new filename":"Cannot create export");
-    auto writeText=[&](const string& text){
-        if(fwrite(text.data(),1,text.size(),f.get())!=text.size()) throw PublicError("Export failed");
-    };
-    if(p.extension()==".json") writeText(json);
-    else {
-        writeText(header+",data_origin,interface,channel,band\n");
-        for(auto& s:a) writeText(format("{},{},RSSI,{},{},{},{},{},{}\n",s.utc,s.ms,s.dbm?format("{}",*s.dbm):"",
-            bool(s.dbm),s.origin,s.device,s.channel,s.band));
+    if(p.extension()==".json"){
+        if(a.size()>50000) throw PublicError("Large datasets require CSV");
+        auto json=jsonEncode(a);
+        if(json.size()>8*1024*1024) throw PublicError("Large datasets require CSV");
+        exportBytesToFile(p,json);
+        return;
     }
-    if(fclose(f.release())!=0) throw PublicError("Export failed");
+    if(p.extension()!=".csv") throw PublicError("Choose .csv or .json");
+    atomicExport(p,[&](FILE* f){
+        writeChunk(f,header+",data_origin,interface,channel,band\n");
+        for(auto& s:a) writeChunk(f,format("{},{},RSSI,{},{},{},{},{},{}\n",s.utc,s.ms,s.dbm?format("{}",*s.dbm):"",
+            bool(s.dbm),s.origin,s.device,s.channel,s.band));
+    });
 }
 }

@@ -2,6 +2,7 @@
 #include <algorithm>
 #include <atomic>
 #include <chrono>
+#include <cstdio>
 #include <cmath>
 #include <deque>
 #include <filesystem>
@@ -11,6 +12,7 @@
 #include <iostream>
 #include <optional>
 #include <sstream>
+#include <string_view>
 #include <vector>
 #include <sqlite3.h>
 
@@ -75,6 +77,9 @@ using LinkUpdate=std::function<void(const Sample&,const Link&)>;
 using SampleVisitor=std::function<bool(const Sample&)>;
 void visitFile(fs::path,const SampleVisitor&);
 vector<Sample> readFile(fs::path);
+// The producer borrows the stream and must leave it open.
+void atomicExport(const fs::path&,const std::function<void(std::FILE*)>&);
+void exportBytesToFile(const fs::path&,std::string_view);
 void writeFile(fs::path,const vector<Sample>&);
 string jsonEncode(const vector<Sample>&);
 vector<Sample> jsonDecode(string);
@@ -83,7 +88,7 @@ using Rows=vector<vector<string>>;
 class Store {
     sqlite3 *db{};
 public:
-    enum class Access { Normal, ReadOnly };
+    enum class Access { Normal, ReadOnly, Authorization };
     explicit Store(Access access=Access::Normal);
     Store(const Store&)=delete;
     ~Store();

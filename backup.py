@@ -9,6 +9,29 @@ import tempfile
 import time
 from contextlib import closing
 
+# Match the core schema. Extension tables can be absent on older v2 installs.
+required = {
+    "prefs": "key value", "logs": "utc message", "profiles": "key utc mean sd",
+    "sessions": "id utc mode origin", "samples": "session utc ms dbm device channel band ema variance",
+    "events": "session utc state score duration_ms ended_utc",
+}
+
+extensions = {
+    "traffic_samples": "series utc elapsed dt down up received sent",
+    "calibration_details": "key variance hz duration_ms count",
+}
+
+def verify_schema(db):
+    if db.execute("PRAGMA user_version").fetchone()[0] not in (2, 3):
+        raise ValueError("Unrecognized CMST schema version")
+    tables = {row[0] for row in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    for table, fields in {**required, **extensions}.items():
+        if table in extensions and table not in tables:
+            continue
+        columns = {row[1] for row in db.execute(f"PRAGMA table_info({table})")}
+        if table not in tables or not set(fields.split()) <= columns:
+            raise ValueError("Incomplete CMST schema")
+
 def snapshot(source, folder):
     os.umask(0o077)
     folder.mkdir(mode=0o700, exist_ok=True)
@@ -28,10 +51,18 @@ def snapshot(source, folder):
             def check_time(*_):
                 if time.monotonic() >= deadline:
                     raise TimeoutError("Snapshot timed out")
+            db.execute("PRAGMA trusted_schema=OFF")
+            verify_schema(db)
             db.backup(dest, pages=256, progress=check_time)
         with closing(sqlite3.connect(temp.absolute().as_uri()+"?mode=ro", uri=True)) as check:
             check.set_progress_handler(lambda: int(time.monotonic() >= deadline), 10000)
             check.execute("PRAGMA trusted_schema=OFF")
+            verify_schema(check)
+            if target.exists():
+                names = {r[0] for r in check.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+                if not any(check.execute(f"SELECT 1 FROM {name} LIMIT 1").fetchone()
+                           for name in (*required, *extensions) if name in names):
+                    raise ValueError("Refusing to replace a snapshot with an empty database")
             if (check.execute("PRAGMA integrity_check(1)").fetchone() != ("ok",)
                     or check.execute("PRAGMA foreign_key_check").fetchone() is not None):
                 raise ValueError("Snapshot verification failed")

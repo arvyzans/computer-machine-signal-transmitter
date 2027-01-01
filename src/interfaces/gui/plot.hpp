@@ -58,6 +58,7 @@ public:
     std::function<void(int)> seek;
     Plot(){setMinimumSize(460,245);setMouseTracking(true);}
     int sizeOfData() const{return mode==TrafficView?int(traffic.size()):int(readings.size());}
+    int firstIndex() const{return std::max(0,endIndex()-window+1);}
     int endIndex() const{return cursor<0?sizeOfData()-1:std::min(cursor,sizeOfData()-1);}
     void zoom(bool in){
         if(mode==Topology)scale=std::clamp(scale*(in?1.15:1/1.15),.55,3.);
@@ -73,7 +74,7 @@ public:
             update();
         }else if(mode!=Spectrum&&seek&&endIndex()>=0){
             double fraction=std::clamp((e->position().x()-68)/std::max(1,width()-96),0.,1.);
-            int hi=endIndex(),lo=std::max(0,hi-window+1);
+            int hi=endIndex(),lo=firstIndex();
             auto time=[&](int i){return mode==TrafficView?traffic[i].elapsed:readings[i].frame.sample.ms/1000.;};
             double target=time(lo)+(time(hi)-time(lo))*fraction;
             int nearest=lo;
@@ -123,7 +124,7 @@ public:
         QPainter p(this);p.setRenderHint(QPainter::Antialiasing);
         p.fillRect(rect(),QColor("#0c1726"));
         QRectF r(68,54,width()-96,height()-104);
-        int hi=endIndex(),lo=std::max(0,hi-window+1);
+        int hi=endIndex(),lo=firstIndex();
         auto note=[&](QString text){p.setPen(muted);p.drawText(rect(),Qt::AlignCenter,text);};
         p.setPen(Qt::white);
         p.drawText(20,27,views[mode]+"    /    "+source);

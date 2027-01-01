@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — reliability and repository maintenance
+
+- Kept revocation available with malformed settings and protected valid backups from empty or incompatible databases.
+- Rejected backward UTC timestamps, limited traffic exports to the selected window and made file publication atomic.
+- Added regression tests, opt-in hardware checks, contribution templates, source staging and a managed Git history wrapper.
+
 ## Unreleased — GPLv3 and installer mascot
 
 - Adopted GPL-3.0-only for original CMST work, replaced both installer illustrations with Pip and added the AHEasing notice.

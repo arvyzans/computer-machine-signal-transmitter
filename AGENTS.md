@@ -6,7 +6,7 @@ For every completed CMST update, automatically commit locally and publish the ve
 - Run relevant checks and review the diff. Commit only the update's changes with a descriptive message. Exclude secrets, personal data, recordings, backups, build products and generated packages.
 - Verify the commit and report its short hash and test results. If committing is blocked, report the blocker and leave the changes intact.
 - Check the GitHub main branch before publishing. Preserve remote changes and use a fast-forward update only. Never force-push. If histories differ, apply only the reviewed changes on top of the remote head and verify the resulting files. Stop and report any unresolved conflict.
-- In this workspace, check whether `build/feasibility/history.git` holds the latest local development history before using the primary checkout. Its original remote is a local bundle. Use the GitHub connector when direct Git access is unavailable.
+- Run `./tools/cmst-git status -sb` first and use that wrapper for repository operations. In this managed workspace it selects the preserved development history outside build directories. Fresh clones use ordinary Git. Keep any earlier local histories private. Publish only reviewed snapshots on top of the GitHub branch when local history contains retired artwork.
 - Verify the GitHub branch after publishing and report the commit link. If publication fails, retain the local commit and report the unsynced changes.
 
 ## Engineering policy

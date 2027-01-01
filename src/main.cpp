@@ -101,7 +101,7 @@ static int command(vector<string> args,bool interactive=false){
         feasibility([](string line){cout<<line<<endl;},&stopped);
         return 0;
     }
-    Store db;
+    Store db(cmd=="authorize"?Store::Access::Authorization:Store::Access::Normal);
     if(cmd=="status"||cmd=="hardware"){
         cout<<machine()<<" • "<<(db.allowed()?"Authorized":"Restricted")<<" • CSI unavailable\n";
         cout<<"Radio session: "<<(radioBusy()?"busy":"idle")<<" • run doctor to verify RSSI.\n";
@@ -109,6 +109,7 @@ static int command(vector<string> args,bool interactive=false){
         cout<<"Allow CMST to read Wi-Fi interface status, local Wi-Fi IP, network path, gateway IP and configuration, radio mode, transmit rate, channel, noise and signal strength. macOS restrictions still apply.\n";
         auto choice=args.size()==2?args[1]:prompt("Type grant or revoke: ");
         if(choice!="grant"&&choice!="revoke") throw PublicError("Authorization unchanged");
+        if(choice=="grant") (void)config();
         db.authorize(choice=="grant");cout<<(db.allowed()?"Authorized":"Restricted")<<"\n";
     }else if(cmd=="logs"||cmd=="history"||cmd=="sessions") cout<<db.report(cmd);
     else if(cmd=="inspect"||cmd=="import"){
